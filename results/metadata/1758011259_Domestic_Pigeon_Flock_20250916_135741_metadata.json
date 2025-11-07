@@ -1,0 +1,21 @@
+{
+  "result_id": "1758011259_Domestic_Pigeon_Flock_20250916_135741",
+  "timestamp": "2025-09-16T13:57:41.127419",
+  "original_image": "uploads\\1758011259_Domestic_Pigeon_Flock.jpg",
+  "detection_type": "face",
+  "total_detections": 0,
+  "detections": [],
+  "processing_info": {
+    "image_size": {
+      "width": 975,
+      "height": 1403
+    },
+    "detection_methods": [],
+    "confidence_stats": {
+      "min": 0,
+      "max": 0,
+      "mean": 0,
+      "count": 0
+    }
+  }
+}

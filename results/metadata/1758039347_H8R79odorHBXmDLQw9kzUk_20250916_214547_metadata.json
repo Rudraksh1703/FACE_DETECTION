@@ -1,0 +1,60 @@
+{
+  "result_id": "1758039347_H8R79odorHBXmDLQw9kzUk_20250916_214547",
+  "timestamp": "2025-09-16T21:45:47.896108",
+  "original_image": "uploads\\1758039347_H8R79odorHBXmDLQw9kzUk.jpg",
+  "detection_type": "object",
+  "total_detections": 2,
+  "detections": [
+    {
+      "bbox": [
+        3,
+        11,
+        1403,
+        2301
+      ],
+      "confidence": 0.7615157961845398,
+      "class_name": "horse",
+      "class_id": 17,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.603986198519483,
+      "aspect_ratio": 0.611416220664978
+    },
+    {
+      "bbox": [
+        1030,
+        98,
+        2297,
+        2263
+      ],
+      "confidence": 0.400390088558197,
+      "class_name": "horse",
+      "class_id": 17,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.5167713400758343,
+      "aspect_ratio": 0.5851409435272217
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 2304,
+      "height": 2304
+    },
+    "detection_methods": [],
+    "confidence_stats": {
+      "min": 0.4,
+      "max": 0.762,
+      "mean": 0.581,
+      "count": 2
+    }
+  }
+}

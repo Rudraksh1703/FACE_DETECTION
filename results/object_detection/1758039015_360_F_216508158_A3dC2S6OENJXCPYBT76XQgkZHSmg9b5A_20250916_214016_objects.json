@@ -1,0 +1,39 @@
+{
+  "total_objects": 2,
+  "class_distribution": {
+    "cat": 1,
+    "dog": 1
+  },
+  "category_distribution": {
+    "animals": 2
+  },
+  "confidence_stats": {},
+  "object_details": [
+    {
+      "class_name": "cat",
+      "category": "animals",
+      "bbox": [
+        64,
+        79,
+        190,
+        330
+      ],
+      "confidence": 0.9297636151313782,
+      "area_ratio": 0.1874039598108747,
+      "aspect_ratio": 0.499872088432312
+    },
+    {
+      "class_name": "dog",
+      "category": "animals",
+      "bbox": [
+        172,
+        34,
+        452,
+        319
+      ],
+      "confidence": 0.8712373971939087,
+      "area_ratio": 0.46963670951536646,
+      "aspect_ratio": 0.9817417860031128
+    }
+  ]
+}

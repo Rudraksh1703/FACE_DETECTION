@@ -1,0 +1,51 @@
+{
+  "total_objects": 3,
+  "class_distribution": {
+    "donut": 3
+  },
+  "category_distribution": {
+    "food": 3
+  },
+  "confidence_stats": {},
+  "object_details": [
+    {
+      "class_name": "donut",
+      "category": "food",
+      "bbox": [
+        176,
+        201,
+        302,
+        317
+      ],
+      "confidence": 0.9149357080459595,
+      "area_ratio": 0.051658886194161716,
+      "aspect_ratio": 1.0849876403808594
+    },
+    {
+      "class_name": "donut",
+      "category": "food",
+      "bbox": [
+        267,
+        199,
+        351,
+        291
+      ],
+      "confidence": 0.8111209273338318,
+      "area_ratio": 0.02732259908368232,
+      "aspect_ratio": 0.9154778122901917
+    },
+    {
+      "class_name": "donut",
+      "category": "food",
+      "bbox": [
+        101,
+        149,
+        209,
+        229
+      ],
+      "confidence": 0.7583433985710144,
+      "area_ratio": 0.030610323262342733,
+      "aspect_ratio": 1.3462907075881958
+    }
+  ]
+}

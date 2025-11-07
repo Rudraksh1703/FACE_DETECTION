@@ -1,0 +1,98 @@
+{
+  "result_id": "1758010994_WhatsApp_Image_2025-09-15_at_16.16.14_9d1fe55d_20250916_135314",
+  "timestamp": "2025-09-16T13:53:14.958541",
+  "original_image": "uploads\\1758010994_WhatsApp_Image_2025-09-15_at_16.16.14_9d1fe55d.jpg",
+  "detection_type": "object",
+  "total_detections": 4,
+  "detections": [
+    {
+      "bbox": [
+        319,
+        424,
+        720,
+        803
+      ],
+      "confidence": 0.8874558210372925,
+      "class_name": "book",
+      "class_id": 73,
+      "category": "objects",
+      "color": [
+        255,
+        255,
+        0
+      ],
+      "area_ratio": 0.123662109375,
+      "aspect_ratio": 1.0577354431152344
+    },
+    {
+      "bbox": [
+        740,
+        402,
+        1037,
+        655
+      ],
+      "confidence": 0.8845654129981995,
+      "class_name": "cell phone",
+      "class_id": 67,
+      "category": "electronics",
+      "color": [
+        128,
+        0,
+        128
+      ],
+      "area_ratio": 0.061210524241129556,
+      "aspect_ratio": 1.1715120077133179
+    },
+    {
+      "bbox": [
+        1069,
+        494,
+        1275,
+        678
+      ],
+      "confidence": 0.811406672000885,
+      "class_name": "cell phone",
+      "class_id": 67,
+      "category": "electronics",
+      "color": [
+        128,
+        0,
+        128
+      ],
+      "area_ratio": 0.030859266916910807,
+      "aspect_ratio": 1.122510552406311
+    },
+    {
+      "bbox": [
+        339,
+        0,
+        927,
+        350
+      ],
+      "confidence": 0.4995344579219818,
+      "class_name": "laptop",
+      "class_id": 63,
+      "category": "electronics",
+      "color": [
+        128,
+        0,
+        128
+      ],
+      "area_ratio": 0.1678936004638672,
+      "aspect_ratio": 1.6804380416870117
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 1280,
+      "height": 960
+    },
+    "detection_methods": [],
+    "confidence_stats": {
+      "min": 0.5,
+      "max": 0.887,
+      "mean": 0.771,
+      "count": 4
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "total_faces": 4,
+  "detection_methods": {
+    "MTCNN": 4
+  },
+  "size_distribution": {
+    "small": 0,
+    "medium": 4,
+    "large": 0
+  },
+  "confidence_levels": {
+    "high": 4,
+    "medium": 0,
+    "low": 0
+  },
+  "face_details": [
+    {
+      "bbox": [
+        594,
+        739,
+        673,
+        834
+      ],
+      "confidence": 0.9999986886978149,
+      "method": "MTCNN",
+      "area": 7505
+    },
+    {
+      "bbox": [
+        613,
+        948,
+        693,
+        1052
+      ],
+      "confidence": 0.9999977350234985,
+      "method": "MTCNN",
+      "area": 8320
+    },
+    {
+      "bbox": [
+        614,
+        581,
+        690,
+        671
+      ],
+      "confidence": 0.999933123588562,
+      "method": "MTCNN",
+      "area": 6840
+    },
+    {
+      "bbox": [
+        585,
+        1094,
+        662,
+        1186
+      ],
+      "confidence": 0.9997454285621643,
+      "method": "MTCNN",
+      "area": 7084
+    }
+  ]
+}

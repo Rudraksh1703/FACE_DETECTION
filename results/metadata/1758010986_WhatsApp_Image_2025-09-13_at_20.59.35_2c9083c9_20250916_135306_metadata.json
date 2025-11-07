@@ -1,0 +1,155 @@
+{
+  "result_id": "1758010986_WhatsApp_Image_2025-09-13_at_20.59.35_2c9083c9_20250916_135306",
+  "timestamp": "2025-09-16T13:53:06.690383",
+  "original_image": "uploads\\1758010986_WhatsApp_Image_2025-09-13_at_20.59.35_2c9083c9.jpg",
+  "detection_type": "object",
+  "total_detections": 7,
+  "detections": [
+    {
+      "bbox": [
+        281,
+        683,
+        958,
+        1278
+      ],
+      "confidence": 0.9272035360336304,
+      "class_name": "car",
+      "class_id": 2,
+      "category": "vehicles",
+      "color": [
+        255,
+        0,
+        0
+      ],
+      "area_ratio": 0.32825475056966147,
+      "aspect_ratio": 1.1374540328979492
+    },
+    {
+      "bbox": [
+        383,
+        604,
+        733,
+        758
+      ],
+      "confidence": 0.7831299901008606,
+      "class_name": "car",
+      "class_id": 2,
+      "category": "vehicles",
+      "color": [
+        255,
+        0,
+        0
+      ],
+      "area_ratio": 0.043995599746704105,
+      "aspect_ratio": 2.2725977897644043
+    },
+    {
+      "bbox": [
+        191,
+        608,
+        301,
+        880
+      ],
+      "confidence": 0.7240887880325317,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.024341920216878254,
+      "aspect_ratio": 0.40680789947509766
+    },
+    {
+      "bbox": [
+        767,
+        591,
+        959,
+        695
+      ],
+      "confidence": 0.6866458654403687,
+      "class_name": "car",
+      "class_id": 2,
+      "category": "vehicles",
+      "color": [
+        255,
+        0,
+        0
+      ],
+      "area_ratio": 0.016280447642008464,
+      "aspect_ratio": 1.8373088836669922
+    },
+    {
+      "bbox": [
+        311,
+        613,
+        403,
+        784
+      ],
+      "confidence": 0.669338583946228,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.012799805005391438,
+      "aspect_ratio": 0.5367162823677063
+    },
+    {
+      "bbox": [
+        0,
+        638,
+        265,
+        1279
+      ],
+      "confidence": 0.6691921949386597,
+      "class_name": "car",
+      "class_id": 2,
+      "category": "vehicles",
+      "color": [
+        255,
+        0,
+        0
+      ],
+      "area_ratio": 0.13813262939453125,
+      "aspect_ratio": 0.4128367006778717
+    },
+    {
+      "bbox": [
+        1,
+        637,
+        274,
+        1278
+      ],
+      "confidence": 0.5142202973365784,
+      "class_name": "bus",
+      "class_id": 5,
+      "category": "vehicles",
+      "color": [
+        255,
+        0,
+        0
+      ],
+      "area_ratio": 0.14247018178304036,
+      "aspect_ratio": 0.42553359270095825
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 960,
+      "height": 1280
+    },
+    "detection_methods": [],
+    "confidence_stats": {
+      "min": 0.514,
+      "max": 0.927,
+      "mean": 0.711,
+      "count": 7
+    }
+  }
+}

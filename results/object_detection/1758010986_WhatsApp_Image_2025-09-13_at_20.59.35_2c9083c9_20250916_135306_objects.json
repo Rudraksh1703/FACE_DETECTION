@@ -1,0 +1,106 @@
+{
+  "total_objects": 7,
+  "class_distribution": {
+    "car": 4,
+    "person": 2,
+    "bus": 1
+  },
+  "category_distribution": {
+    "vehicles": 5,
+    "people": 2
+  },
+  "confidence_stats": {},
+  "object_details": [
+    {
+      "class_name": "car",
+      "category": "vehicles",
+      "bbox": [
+        281,
+        683,
+        958,
+        1278
+      ],
+      "confidence": 0.9272035360336304,
+      "area_ratio": 0.32825475056966147,
+      "aspect_ratio": 1.1374540328979492
+    },
+    {
+      "class_name": "car",
+      "category": "vehicles",
+      "bbox": [
+        383,
+        604,
+        733,
+        758
+      ],
+      "confidence": 0.7831299901008606,
+      "area_ratio": 0.043995599746704105,
+      "aspect_ratio": 2.2725977897644043
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        191,
+        608,
+        301,
+        880
+      ],
+      "confidence": 0.7240887880325317,
+      "area_ratio": 0.024341920216878254,
+      "aspect_ratio": 0.40680789947509766
+    },
+    {
+      "class_name": "car",
+      "category": "vehicles",
+      "bbox": [
+        767,
+        591,
+        959,
+        695
+      ],
+      "confidence": 0.6866458654403687,
+      "area_ratio": 0.016280447642008464,
+      "aspect_ratio": 1.8373088836669922
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        311,
+        613,
+        403,
+        784
+      ],
+      "confidence": 0.669338583946228,
+      "area_ratio": 0.012799805005391438,
+      "aspect_ratio": 0.5367162823677063
+    },
+    {
+      "class_name": "car",
+      "category": "vehicles",
+      "bbox": [
+        0,
+        638,
+        265,
+        1279
+      ],
+      "confidence": 0.6691921949386597,
+      "area_ratio": 0.13813262939453125,
+      "aspect_ratio": 0.4128367006778717
+    },
+    {
+      "class_name": "bus",
+      "category": "vehicles",
+      "bbox": [
+        1,
+        637,
+        274,
+        1278
+      ],
+      "confidence": 0.5142202973365784,
+      "area_ratio": 0.14247018178304036,
+      "aspect_ratio": 0.42553359270095825
+    }
+  ]
+}

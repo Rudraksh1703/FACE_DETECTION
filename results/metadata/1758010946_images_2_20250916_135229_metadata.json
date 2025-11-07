@@ -1,0 +1,60 @@
+{
+  "result_id": "1758010946_images_2_20250916_135229",
+  "timestamp": "2025-09-16T13:52:29.607764",
+  "original_image": "uploads\\1758010946_images_2.jpg",
+  "detection_type": "object",
+  "total_detections": 2,
+  "detections": [
+    {
+      "bbox": [
+        152,
+        14,
+        228,
+        168
+      ],
+      "confidence": 0.9230529069900513,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.22971615105365792,
+      "aspect_ratio": 0.48910507559776306
+    },
+    {
+      "bbox": [
+        34,
+        36,
+        182,
+        157
+      ],
+      "confidence": 0.9020835757255554,
+      "class_name": "car",
+      "class_id": 2,
+      "category": "vehicles",
+      "color": [
+        255,
+        0,
+        0
+      ],
+      "area_ratio": 0.35212051910080583,
+      "aspect_ratio": 1.2274760007858276
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 268,
+      "height": 188
+    },
+    "detection_methods": [],
+    "confidence_stats": {
+      "min": 0.902,
+      "max": 0.923,
+      "mean": 0.913,
+      "count": 2
+    }
+  }
+}

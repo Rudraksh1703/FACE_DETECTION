@@ -1,0 +1,60 @@
+{
+  "result_id": "1758039363_Nokota_Horses_cropped_20250916_214604",
+  "timestamp": "2025-09-16T21:46:04.109958",
+  "original_image": "uploads\\1758039363_Nokota_Horses_cropped.jpg",
+  "detection_type": "object",
+  "total_detections": 2,
+  "detections": [
+    {
+      "bbox": [
+        132,
+        20,
+        513,
+        332
+      ],
+      "confidence": 0.8464442491531372,
+      "class_name": "horse",
+      "class_id": 17,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.6169679615929912,
+      "aspect_ratio": 1.2217943668365479
+    },
+    {
+      "bbox": [
+        21,
+        14,
+        307,
+        331
+      ],
+      "confidence": 0.5695709586143494,
+      "class_name": "horse",
+      "class_id": 17,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.46891472480732876,
+      "aspect_ratio": 0.9013788104057312
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 529,
+      "height": 364
+    },
+    "detection_methods": [],
+    "confidence_stats": {
+      "min": 0.57,
+      "max": 0.846,
+      "mean": 0.708,
+      "count": 2
+    }
+  }
+}

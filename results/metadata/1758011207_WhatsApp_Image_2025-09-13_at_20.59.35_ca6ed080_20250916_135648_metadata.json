@@ -1,0 +1,105 @@
+{
+  "result_id": "1758011207_WhatsApp_Image_2025-09-13_at_20.59.35_ca6ed080_20250916_135648",
+  "timestamp": "2025-09-16T13:56:48.755325",
+  "original_image": "uploads\\1758011207_WhatsApp_Image_2025-09-13_at_20.59.35_ca6ed080.jpg",
+  "detection_type": "face",
+  "total_detections": 8,
+  "detections": [
+    {
+      "bbox": [
+        447,
+        97,
+        473,
+        130
+      ],
+      "confidence": 0.9999263286590576,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        775,
+        79,
+        803,
+        114
+      ],
+      "confidence": 0.9997913241386414,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        586,
+        103,
+        612,
+        134
+      ],
+      "confidence": 0.9994995594024658,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        941,
+        96,
+        976,
+        139
+      ],
+      "confidence": 0.9994266033172607,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        159,
+        68,
+        186,
+        109
+      ],
+      "confidence": 0.996743381023407,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        867,
+        77,
+        899,
+        118
+      ],
+      "confidence": 0.9839770197868347,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        644,
+        85,
+        675,
+        125
+      ],
+      "confidence": 0.9792518019676208,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        520,
+        98,
+        549,
+        127
+      ],
+      "confidence": 0.904818058013916,
+      "method": "MediaPipe"
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 1152,
+      "height": 520
+    },
+    "detection_methods": [
+      "MediaPipe",
+      "MTCNN"
+    ],
+    "confidence_stats": {
+      "min": 0.905,
+      "max": 1.0,
+      "mean": 0.983,
+      "count": 8
+    }
+  }
+}

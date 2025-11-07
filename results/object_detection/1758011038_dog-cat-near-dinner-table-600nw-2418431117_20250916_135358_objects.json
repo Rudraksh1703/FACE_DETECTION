@@ -1,0 +1,84 @@
+{
+  "total_objects": 5,
+  "class_distribution": {
+    "cat": 1,
+    "dog": 1,
+    "bowl": 1,
+    "cake": 1,
+    "dining table": 1
+  },
+  "category_distribution": {
+    "animals": 2,
+    "objects": 1,
+    "food": 1,
+    "furniture": 1
+  },
+  "confidence_stats": {},
+  "object_details": [
+    {
+      "class_name": "cat",
+      "category": "animals",
+      "bbox": [
+        344,
+        134,
+        435,
+        211
+      ],
+      "confidence": 0.8915417194366455,
+      "area_ratio": 0.036944340045018405,
+      "aspect_ratio": 1.2026253938674927
+    },
+    {
+      "class_name": "dog",
+      "category": "animals",
+      "bbox": [
+        175,
+        99,
+        338,
+        213
+      ],
+      "confidence": 0.8371707201004028,
+      "area_ratio": 0.0971628446207939,
+      "aspect_ratio": 1.4285169839859009
+    },
+    {
+      "class_name": "bowl",
+      "category": "objects",
+      "bbox": [
+        456,
+        231,
+        599,
+        312
+      ],
+      "confidence": 0.7734327912330627,
+      "area_ratio": 0.06127897854232387,
+      "aspect_ratio": 1.7560168504714966
+    },
+    {
+      "class_name": "cake",
+      "category": "food",
+      "bbox": [
+        297,
+        198,
+        363,
+        257
+      ],
+      "confidence": 0.5653493404388428,
+      "area_ratio": 0.02062075385285226,
+      "aspect_ratio": 1.1087219715118408
+    },
+    {
+      "class_name": "dining table",
+      "category": "furniture",
+      "bbox": [
+        0,
+        201,
+        596,
+        313
+      ],
+      "confidence": 0.5283956527709961,
+      "area_ratio": 0.3501005520504732,
+      "aspect_ratio": 5.328649044036865
+    }
+  ]
+}

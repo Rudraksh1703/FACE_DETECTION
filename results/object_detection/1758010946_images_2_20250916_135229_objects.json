@@ -1,0 +1,40 @@
+{
+  "total_objects": 2,
+  "class_distribution": {
+    "person": 1,
+    "car": 1
+  },
+  "category_distribution": {
+    "people": 1,
+    "vehicles": 1
+  },
+  "confidence_stats": {},
+  "object_details": [
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        152,
+        14,
+        228,
+        168
+      ],
+      "confidence": 0.9230529069900513,
+      "area_ratio": 0.22971615105365792,
+      "aspect_ratio": 0.48910507559776306
+    },
+    {
+      "class_name": "car",
+      "category": "vehicles",
+      "bbox": [
+        34,
+        36,
+        182,
+        157
+      ],
+      "confidence": 0.9020835757255554,
+      "area_ratio": 0.35212051910080583,
+      "aspect_ratio": 1.2274760007858276
+    }
+  ]
+}

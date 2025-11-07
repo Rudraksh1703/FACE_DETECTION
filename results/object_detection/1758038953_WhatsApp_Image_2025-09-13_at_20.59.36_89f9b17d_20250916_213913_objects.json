@@ -1,0 +1,198 @@
+{
+  "total_objects": 14,
+  "class_distribution": {
+    "person": 10,
+    "motorcycle": 3,
+    "cell phone": 1
+  },
+  "category_distribution": {
+    "people": 10,
+    "vehicles": 3,
+    "electronics": 1
+  },
+  "confidence_stats": {},
+  "object_details": [
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        502,
+        433,
+        891,
+        1199
+      ],
+      "confidence": 0.9345064163208008,
+      "area_ratio": 0.15516756184895833,
+      "aspect_ratio": 0.5070542693138123
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        89,
+        374,
+        580,
+        1199
+      ],
+      "confidence": 0.9221389889717102,
+      "area_ratio": 0.21077374674479166,
+      "aspect_ratio": 0.5954598784446716
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        836,
+        419,
+        1117,
+        1198
+      ],
+      "confidence": 0.8777970671653748,
+      "area_ratio": 0.11374422200520834,
+      "aspect_ratio": 0.36079859733581543
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        938,
+        315,
+        1596,
+        1198
+      ],
+      "confidence": 0.862762451171875,
+      "area_ratio": 0.3023638671875,
+      "aspect_ratio": 0.7451770305633545
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        414,
+        85,
+        1080,
+        687
+      ],
+      "confidence": 0.8443572521209717,
+      "area_ratio": 0.20887530924479167,
+      "aspect_ratio": 1.1045244932174683
+    },
+    {
+      "class_name": "motorcycle",
+      "category": "vehicles",
+      "bbox": [
+        44,
+        364,
+        178,
+        519
+      ],
+      "confidence": 0.843814492225647,
+      "area_ratio": 0.010874074300130208,
+      "aspect_ratio": 0.8670352697372437
+    },
+    {
+      "class_name": "cell phone",
+      "category": "electronics",
+      "bbox": [
+        912,
+        844,
+        998,
+        889
+      ],
+      "confidence": 0.7641348242759705,
+      "area_ratio": 0.001994049326578776,
+      "aspect_ratio": 1.9216381311416626
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        1376,
+        187,
+        1432,
+        332
+      ],
+      "confidence": 0.7368741035461426,
+      "area_ratio": 0.004280304463704427,
+      "aspect_ratio": 0.3868813216686249
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        1268,
+        187,
+        1294,
+        286
+      ],
+      "confidence": 0.6836471557617188,
+      "area_ratio": 0.0013374244689941406,
+      "aspect_ratio": 0.2653055191040039
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        257,
+        283,
+        315,
+        379
+      ],
+      "confidence": 0.6225146651268005,
+      "area_ratio": 0.0028955891927083333,
+      "aspect_ratio": 0.6009634137153625
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        1291,
+        176,
+        1331,
+        289
+      ],
+      "confidence": 0.6202836632728577,
+      "area_ratio": 0.002352514394124349,
+      "aspect_ratio": 0.3549663722515106
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        1411,
+        174,
+        1461,
+        326
+      ],
+      "confidence": 0.596371591091156,
+      "area_ratio": 0.003952127075195312,
+      "aspect_ratio": 0.33255988359451294
+    },
+    {
+      "class_name": "motorcycle",
+      "category": "vehicles",
+      "bbox": [
+        585,
+        296,
+        657,
+        409
+      ],
+      "confidence": 0.5478365421295166,
+      "area_ratio": 0.004240047963460287,
+      "aspect_ratio": 0.6393616795539856
+    },
+    {
+      "class_name": "motorcycle",
+      "category": "vehicles",
+      "bbox": [
+        1294,
+        229,
+        1369,
+        325
+      ],
+      "confidence": 0.5009837746620178,
+      "area_ratio": 0.003720294189453125,
+      "aspect_ratio": 0.7755241990089417
+    }
+  ]
+}

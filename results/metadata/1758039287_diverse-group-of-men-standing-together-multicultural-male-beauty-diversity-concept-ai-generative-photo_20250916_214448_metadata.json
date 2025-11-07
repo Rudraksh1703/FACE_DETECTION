@@ -1,0 +1,174 @@
+{
+  "result_id": "1758039287_diverse-group-of-men-standing-together-multicultural-male-beauty-diversity-concept-ai-generative-photo_20250916_214448",
+  "timestamp": "2025-09-16T21:44:48.075800",
+  "original_image": "uploads\\1758039287_diverse-group-of-men-standing-together-multicultural-male-beauty-diversity-concept-ai-generative-photo.jpeg",
+  "detection_type": "object",
+  "total_detections": 8,
+  "detections": [
+    {
+      "bbox": [
+        0,
+        36,
+        106,
+        199
+      ],
+      "confidence": 0.9330553412437439,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.17111887270129225,
+      "aspect_ratio": 0.646789014339447
+    },
+    {
+      "bbox": [
+        90,
+        37,
+        238,
+        198
+      ],
+      "confidence": 0.931088387966156,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.23561719526590458,
+      "aspect_ratio": 0.9169824719429016
+    },
+    {
+      "bbox": [
+        203,
+        6,
+        336,
+        199
+      ],
+      "confidence": 0.9293379783630371,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.2571499324366302,
+      "aspect_ratio": 0.6930766701698303
+    },
+    {
+      "bbox": [
+        321,
+        32,
+        447,
+        200
+      ],
+      "confidence": 0.9206586480140686,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.20958875652335984,
+      "aspect_ratio": 0.7548038959503174
+    },
+    {
+      "bbox": [
+        393,
+        21,
+        502,
+        200
+      ],
+      "confidence": 0.917833685874939,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.19459298894135188,
+      "aspect_ratio": 0.6143574118614197
+    },
+    {
+      "bbox": [
+        291,
+        16,
+        351,
+        116
+      ],
+      "confidence": 0.838061511516571,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.05941194629100398,
+      "aspect_ratio": 0.5978156924247742
+    },
+    {
+      "bbox": [
+        178,
+        8,
+        236,
+        108
+      ],
+      "confidence": 0.8363634347915649,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.0575749118569831,
+      "aspect_ratio": 0.5812042951583862
+    },
+    {
+      "bbox": [
+        66,
+        30,
+        142,
+        123
+      ],
+      "confidence": 0.808418869972229,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.06975046692501242,
+      "aspect_ratio": 0.823850691318512
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 503,
+      "height": 200
+    },
+    "detection_methods": [],
+    "confidence_stats": {
+      "min": 0.808,
+      "max": 0.933,
+      "mean": 0.889,
+      "count": 8
+    }
+  }
+}

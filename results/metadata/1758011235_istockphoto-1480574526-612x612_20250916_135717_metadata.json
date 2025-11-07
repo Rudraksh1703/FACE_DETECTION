@@ -1,0 +1,164 @@
+{
+  "result_id": "1758011235_istockphoto-1480574526-612x612_20250916_135717",
+  "timestamp": "2025-09-16T13:57:17.018193",
+  "original_image": "uploads\\1758011235_istockphoto-1480574526-612x612.jpg",
+  "detection_type": "face",
+  "total_detections": 14,
+  "detections": [
+    {
+      "bbox": [
+        70,
+        195,
+        109,
+        245
+      ],
+      "confidence": 0.9999992847442627,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        144,
+        178,
+        181,
+        227
+      ],
+      "confidence": 0.9999988079071045,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        91,
+        107,
+        133,
+        157
+      ],
+      "confidence": 0.9999972581863403,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        238,
+        172,
+        275,
+        224
+      ],
+      "confidence": 0.999992847442627,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        493,
+        120,
+        525,
+        158
+      ],
+      "confidence": 0.9999867677688599,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        528,
+        168,
+        561,
+        205
+      ],
+      "confidence": 0.9999797344207764,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        142,
+        79,
+        178,
+        125
+      ],
+      "confidence": 0.9999774694442749,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        460,
+        170,
+        488,
+        201
+      ],
+      "confidence": 0.999862551689148,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        376,
+        176,
+        410,
+        214
+      ],
+      "confidence": 0.9998257756233215,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        324,
+        162,
+        356,
+        203
+      ],
+      "confidence": 0.9997748732566833,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        294,
+        129,
+        324,
+        165
+      ],
+      "confidence": 0.9997397065162659,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        564,
+        126,
+        597,
+        168
+      ],
+      "confidence": 0.9994605183601379,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        446,
+        126,
+        475,
+        161
+      ],
+      "confidence": 0.9992232322692871,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        243,
+        100,
+        277,
+        143
+      ],
+      "confidence": 0.9834418892860413,
+      "method": "MTCNN"
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 612,
+      "height": 408
+    },
+    "detection_methods": [
+      "MTCNN"
+    ],
+    "confidence_stats": {
+      "min": 0.983,
+      "max": 1.0,
+      "mean": 0.999,
+      "count": 14
+    }
+  }
+}

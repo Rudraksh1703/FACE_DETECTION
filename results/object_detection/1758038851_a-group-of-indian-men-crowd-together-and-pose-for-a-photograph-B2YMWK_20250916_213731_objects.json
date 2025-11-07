@@ -1,0 +1,129 @@
+{
+  "total_objects": 9,
+  "class_distribution": {
+    "person": 9
+  },
+  "category_distribution": {
+    "people": 9
+  },
+  "confidence_stats": {},
+  "object_details": [
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        859,
+        315,
+        1299,
+        861
+      ],
+      "confidence": 0.9258387088775635,
+      "area_ratio": 0.1932196828733505,
+      "aspect_ratio": 0.8044626712799072
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        529,
+        278,
+        944,
+        859
+      ],
+      "confidence": 0.9098598957061768,
+      "area_ratio": 0.19403348286128097,
+      "aspect_ratio": 0.7143974304199219
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        15,
+        277,
+        509,
+        858
+      ],
+      "confidence": 0.8730828762054443,
+      "area_ratio": 0.2310330755149662,
+      "aspect_ratio": 0.8492136597633362
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        838,
+        276,
+        1043,
+        646
+      ],
+      "confidence": 0.7549725770950317,
+      "area_ratio": 0.060950537596556165,
+      "aspect_ratio": 0.5536855459213257
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        1236,
+        282,
+        1299,
+        576
+      ],
+      "confidence": 0.7479532361030579,
+      "area_ratio": 0.014929116712262634,
+      "aspect_ratio": 0.21449041366577148
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        409,
+        221,
+        649,
+        820
+      ],
+      "confidence": 0.7108138799667358,
+      "area_ratio": 0.11575512451721919,
+      "aspect_ratio": 0.4014895260334015
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        287,
+        319,
+        535,
+        852
+      ],
+      "confidence": 0.6568514704704285,
+      "area_ratio": 0.10639597833521082,
+      "aspect_ratio": 0.4667099118232727
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        1177,
+        285,
+        1257,
+        558
+      ],
+      "confidence": 0.5891895294189453,
+      "area_ratio": 0.01767583468277277,
+      "aspect_ratio": 0.29378658533096313
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        0,
+        385,
+        81,
+        666
+      ],
+      "confidence": 0.5105854272842407,
+      "area_ratio": 0.018270080978938688,
+      "aspect_ratio": 0.2871670722961426
+    }
+  ]
+}

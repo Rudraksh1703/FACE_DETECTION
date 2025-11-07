@@ -1,0 +1,117 @@
+{
+  "result_id": "1758038904_dog-cat-near-dinner-table-600nw-2418431117_20250916_213824",
+  "timestamp": "2025-09-16T21:38:24.831468",
+  "original_image": "uploads\\1758038904_dog-cat-near-dinner-table-600nw-2418431117.webp",
+  "detection_type": "object",
+  "total_detections": 5,
+  "detections": [
+    {
+      "bbox": [
+        344,
+        134,
+        435,
+        211
+      ],
+      "confidence": 0.8915417194366455,
+      "class_name": "cat",
+      "class_id": 15,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.036944340045018405,
+      "aspect_ratio": 1.2026253938674927
+    },
+    {
+      "bbox": [
+        175,
+        99,
+        338,
+        213
+      ],
+      "confidence": 0.8371707201004028,
+      "class_name": "dog",
+      "class_id": 16,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.0971628446207939,
+      "aspect_ratio": 1.4285169839859009
+    },
+    {
+      "bbox": [
+        456,
+        231,
+        599,
+        312
+      ],
+      "confidence": 0.7734327912330627,
+      "class_name": "bowl",
+      "class_id": 45,
+      "category": "objects",
+      "color": [
+        255,
+        255,
+        0
+      ],
+      "area_ratio": 0.06127897854232387,
+      "aspect_ratio": 1.7560168504714966
+    },
+    {
+      "bbox": [
+        297,
+        198,
+        363,
+        257
+      ],
+      "confidence": 0.5653493404388428,
+      "class_name": "cake",
+      "class_id": 55,
+      "category": "food",
+      "color": [
+        255,
+        0,
+        255
+      ],
+      "area_ratio": 0.02062075385285226,
+      "aspect_ratio": 1.1087219715118408
+    },
+    {
+      "bbox": [
+        0,
+        201,
+        596,
+        313
+      ],
+      "confidence": 0.5283956527709961,
+      "class_name": "dining table",
+      "class_id": 60,
+      "category": "furniture",
+      "color": [
+        0,
+        255,
+        255
+      ],
+      "area_ratio": 0.3501005520504732,
+      "aspect_ratio": 5.328649044036865
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 600,
+      "height": 317
+    },
+    "detection_methods": [],
+    "confidence_stats": {
+      "min": 0.528,
+      "max": 0.892,
+      "mean": 0.719,
+      "count": 5
+    }
+  }
+}

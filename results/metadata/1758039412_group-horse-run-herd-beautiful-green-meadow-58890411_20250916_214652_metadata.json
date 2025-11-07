@@ -1,0 +1,136 @@
+{
+  "result_id": "1758039412_group-horse-run-herd-beautiful-green-meadow-58890411_20250916_214652",
+  "timestamp": "2025-09-16T21:46:52.733225",
+  "original_image": "uploads\\1758039412_group-horse-run-herd-beautiful-green-meadow-58890411.webp",
+  "detection_type": "object",
+  "total_detections": 6,
+  "detections": [
+    {
+      "bbox": [
+        122,
+        81,
+        340,
+        322
+      ],
+      "confidence": 0.928669273853302,
+      "class_name": "horse",
+      "class_id": 17,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.16535357451319097,
+      "aspect_ratio": 0.9054334163665771
+    },
+    {
+      "bbox": [
+        417,
+        76,
+        589,
+        344
+      ],
+      "confidence": 0.8961694240570068,
+      "class_name": "horse",
+      "class_id": 17,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.14475204391096105,
+      "aspect_ratio": 0.6432892084121704
+    },
+    {
+      "bbox": [
+        301,
+        58,
+        423,
+        327
+      ],
+      "confidence": 0.8714723587036133,
+      "class_name": "horse",
+      "class_id": 17,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.10303607883165829,
+      "aspect_ratio": 0.4561458230018616
+    },
+    {
+      "bbox": [
+        598,
+        121,
+        762,
+        322
+      ],
+      "confidence": 0.8472228646278381,
+      "class_name": "horse",
+      "class_id": 17,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.10319984934437815,
+      "aspect_ratio": 0.8143266439437866
+    },
+    {
+      "bbox": [
+        542,
+        93,
+        626,
+        300
+      ],
+      "confidence": 0.7837019562721252,
+      "class_name": "horse",
+      "class_id": 17,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.05440712473500314,
+      "aspect_ratio": 0.4023774564266205
+    },
+    {
+      "bbox": [
+        22,
+        85,
+        174,
+        329
+      ],
+      "confidence": 0.6507273316383362,
+      "class_name": "horse",
+      "class_id": 17,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.11654765526853016,
+      "aspect_ratio": 0.6210629343986511
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 800,
+      "height": 398
+    },
+    "detection_methods": [],
+    "confidence_stats": {
+      "min": 0.651,
+      "max": 0.929,
+      "mean": 0.83,
+      "count": 6
+    }
+  }
+}

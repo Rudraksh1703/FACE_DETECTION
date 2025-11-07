@@ -1,0 +1,67 @@
+{
+  "total_objects": 4,
+  "class_distribution": {
+    "book": 1,
+    "cell phone": 2,
+    "laptop": 1
+  },
+  "category_distribution": {
+    "objects": 1,
+    "electronics": 3
+  },
+  "confidence_stats": {},
+  "object_details": [
+    {
+      "class_name": "book",
+      "category": "objects",
+      "bbox": [
+        319,
+        424,
+        720,
+        803
+      ],
+      "confidence": 0.8874558210372925,
+      "area_ratio": 0.123662109375,
+      "aspect_ratio": 1.0577354431152344
+    },
+    {
+      "class_name": "cell phone",
+      "category": "electronics",
+      "bbox": [
+        740,
+        402,
+        1037,
+        655
+      ],
+      "confidence": 0.8845654129981995,
+      "area_ratio": 0.061210524241129556,
+      "aspect_ratio": 1.1715120077133179
+    },
+    {
+      "class_name": "cell phone",
+      "category": "electronics",
+      "bbox": [
+        1069,
+        494,
+        1275,
+        678
+      ],
+      "confidence": 0.811406672000885,
+      "area_ratio": 0.030859266916910807,
+      "aspect_ratio": 1.122510552406311
+    },
+    {
+      "class_name": "laptop",
+      "category": "electronics",
+      "bbox": [
+        339,
+        0,
+        927,
+        350
+      ],
+      "confidence": 0.4995344579219818,
+      "area_ratio": 0.1678936004638672,
+      "aspect_ratio": 1.6804380416870117
+    }
+  ]
+}

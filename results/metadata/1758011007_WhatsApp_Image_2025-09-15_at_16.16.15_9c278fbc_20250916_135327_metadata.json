@@ -1,0 +1,41 @@
+{
+  "result_id": "1758011007_WhatsApp_Image_2025-09-15_at_16.16.15_9c278fbc_20250916_135327",
+  "timestamp": "2025-09-16T13:53:27.872211",
+  "original_image": "uploads\\1758011007_WhatsApp_Image_2025-09-15_at_16.16.15_9c278fbc.jpg",
+  "detection_type": "object",
+  "total_detections": 1,
+  "detections": [
+    {
+      "bbox": [
+        1,
+        408,
+        570,
+        1277
+      ],
+      "confidence": 0.685421884059906,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.40258890787760415,
+      "aspect_ratio": 0.6545408964157104
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 960,
+      "height": 1280
+    },
+    "detection_methods": [],
+    "confidence_stats": {
+      "min": 0.685,
+      "max": 0.685,
+      "mean": 0.685,
+      "count": 1
+    }
+  }
+}

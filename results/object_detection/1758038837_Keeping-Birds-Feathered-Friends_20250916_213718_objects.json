@@ -1,0 +1,38 @@
+{
+  "total_objects": 2,
+  "class_distribution": {
+    "bird": 2
+  },
+  "category_distribution": {
+    "animals": 2
+  },
+  "confidence_stats": {},
+  "object_details": [
+    {
+      "class_name": "bird",
+      "category": "animals",
+      "bbox": [
+        559,
+        223,
+        2513,
+        1236
+      ],
+      "confidence": 0.8835636377334595,
+      "area_ratio": 0.4556389147208309,
+      "aspect_ratio": 1.9289348125457764
+    },
+    {
+      "class_name": "bird",
+      "category": "animals",
+      "bbox": [
+        232,
+        668,
+        1239,
+        1505
+      ],
+      "confidence": 0.7473685145378113,
+      "area_ratio": 0.19412082903653508,
+      "aspect_ratio": 1.2023016214370728
+    }
+  ]
+}

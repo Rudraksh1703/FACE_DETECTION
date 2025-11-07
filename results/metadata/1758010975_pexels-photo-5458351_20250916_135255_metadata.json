@@ -1,0 +1,288 @@
+{
+  "result_id": "1758010975_pexels-photo-5458351_20250916_135255",
+  "timestamp": "2025-09-16T13:52:55.850243",
+  "original_image": "uploads\\1758010975_pexels-photo-5458351.jpeg",
+  "detection_type": "object",
+  "total_detections": 14,
+  "detections": [
+    {
+      "bbox": [
+        307,
+        199,
+        448,
+        553
+      ],
+      "confidence": 0.8936514854431152,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.1593840125,
+      "aspect_ratio": 0.3967500329017639
+    },
+    {
+      "bbox": [
+        456,
+        381,
+        499,
+        455
+      ],
+      "confidence": 0.7911559343338013,
+      "class_name": "bird",
+      "class_id": 14,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.01023117734375,
+      "aspect_ratio": 0.5822897553443909
+    },
+    {
+      "bbox": [
+        0,
+        414,
+        53,
+        494
+      ],
+      "confidence": 0.7760131359100342,
+      "class_name": "bird",
+      "class_id": 14,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.013645975,
+      "aspect_ratio": 0.6758222579956055
+    },
+    {
+      "bbox": [
+        450,
+        300,
+        499,
+        368
+      ],
+      "confidence": 0.6896572113037109,
+      "class_name": "bird",
+      "class_id": 14,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.01065216171875,
+      "aspect_ratio": 0.7402932643890381
+    },
+    {
+      "bbox": [
+        234,
+        414,
+        273,
+        459
+      ],
+      "confidence": 0.6142558455467224,
+      "class_name": "bird",
+      "class_id": 14,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.00564441796875,
+      "aspect_ratio": 0.8838638663291931
+    },
+    {
+      "bbox": [
+        0,
+        183,
+        35,
+        244
+      ],
+      "confidence": 0.565482497215271,
+      "class_name": "bird",
+      "class_id": 14,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.0067883375,
+      "aspect_ratio": 0.5755766034126282
+    },
+    {
+      "bbox": [
+        239,
+        336,
+        298,
+        384
+      ],
+      "confidence": 0.5327391624450684,
+      "class_name": "bird",
+      "class_id": 14,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.00907954296875,
+      "aspect_ratio": 1.244597315788269
+    },
+    {
+      "bbox": [
+        468,
+        126,
+        494,
+        150
+      ],
+      "confidence": 0.5153576731681824,
+      "class_name": "bird",
+      "class_id": 14,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.0019647943359375,
+      "aspect_ratio": 1.0869344472885132
+    },
+    {
+      "bbox": [
+        237,
+        189,
+        287,
+        244
+      ],
+      "confidence": 0.5021397471427917,
+      "class_name": "bird",
+      "class_id": 14,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.008898175,
+      "aspect_ratio": 0.9182035326957703
+    },
+    {
+      "bbox": [
+        100,
+        375,
+        165,
+        434
+      ],
+      "confidence": 0.4833851456642151,
+      "class_name": "bird",
+      "class_id": 14,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.0121740390625,
+      "aspect_ratio": 1.1092135906219482
+    },
+    {
+      "bbox": [
+        378,
+        147,
+        436,
+        186
+      ],
+      "confidence": 0.4540543258190155,
+      "class_name": "bird",
+      "class_id": 14,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.0070322765625,
+      "aspect_ratio": 1.5068687200546265
+    },
+    {
+      "bbox": [
+        282,
+        185,
+        319,
+        240
+      ],
+      "confidence": 0.41934511065483093,
+      "class_name": "bird",
+      "class_id": 14,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.0065054625,
+      "aspect_ratio": 0.6843929290771484
+    },
+    {
+      "bbox": [
+        431,
+        270,
+        479,
+        316
+      ],
+      "confidence": 0.4077025055885315,
+      "class_name": "bird",
+      "class_id": 14,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.0069867890625,
+      "aspect_ratio": 1.02192223072052
+    },
+    {
+      "bbox": [
+        298,
+        379,
+        331,
+        403
+      ],
+      "confidence": 0.40509870648384094,
+      "class_name": "bird",
+      "class_id": 14,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.0025126955078125,
+      "aspect_ratio": 1.380389928817749
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 500,
+      "height": 625
+    },
+    "detection_methods": [],
+    "confidence_stats": {
+      "min": 0.405,
+      "max": 0.894,
+      "mean": 0.575,
+      "count": 14
+    }
+  }
+}

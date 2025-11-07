@@ -1,0 +1,105 @@
+{
+  "result_id": "1758011242_WhatsApp_Image_2025-09-13_at_20.59.36_a79a60b7_20250916_135725",
+  "timestamp": "2025-09-16T13:57:25.272180",
+  "original_image": "uploads\\1758011242_WhatsApp_Image_2025-09-13_at_20.59.36_a79a60b7.jpg",
+  "detection_type": "face",
+  "total_detections": 8,
+  "detections": [
+    {
+      "bbox": [
+        829,
+        227,
+        926,
+        364
+      ],
+      "confidence": 1.0,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        570,
+        239,
+        672,
+        375
+      ],
+      "confidence": 0.9999994039535522,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        274,
+        255,
+        384,
+        393
+      ],
+      "confidence": 0.999993085861206,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        1226,
+        235,
+        1338,
+        368
+      ],
+      "confidence": 0.9999927282333374,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        761,
+        115,
+        801,
+        168
+      ],
+      "confidence": 0.9999456405639648,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        477,
+        86,
+        506,
+        126
+      ],
+      "confidence": 0.9999380111694336,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        159,
+        706,
+        235,
+        782
+      ],
+      "confidence": 0.85,
+      "method": "OpenCV"
+    },
+    {
+      "bbox": [
+        1346,
+        306,
+        1421,
+        381
+      ],
+      "confidence": 0.85,
+      "method": "OpenCV"
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 1600,
+      "height": 1200
+    },
+    "detection_methods": [
+      "OpenCV",
+      "MTCNN"
+    ],
+    "confidence_stats": {
+      "min": 0.85,
+      "max": 1.0,
+      "mean": 0.962,
+      "count": 8
+    }
+  }
+}

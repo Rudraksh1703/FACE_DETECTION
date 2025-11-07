@@ -1,0 +1,25 @@
+{
+  "total_objects": 1,
+  "class_distribution": {
+    "dog": 1
+  },
+  "category_distribution": {
+    "animals": 1
+  },
+  "confidence_stats": {},
+  "object_details": [
+    {
+      "class_name": "dog",
+      "category": "animals",
+      "bbox": [
+        15,
+        39,
+        229,
+        271
+      ],
+      "confidence": 0.4085877537727356,
+      "area_ratio": 0.21428864332231726,
+      "aspect_ratio": 0.9209749102592468
+    }
+  ]
+}

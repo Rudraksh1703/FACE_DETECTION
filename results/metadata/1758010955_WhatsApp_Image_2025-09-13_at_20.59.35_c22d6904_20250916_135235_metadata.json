@@ -1,0 +1,212 @@
+{
+  "result_id": "1758010955_WhatsApp_Image_2025-09-13_at_20.59.35_c22d6904_20250916_135235",
+  "timestamp": "2025-09-16T13:52:35.829111",
+  "original_image": "uploads\\1758010955_WhatsApp_Image_2025-09-13_at_20.59.35_c22d6904.jpg",
+  "detection_type": "object",
+  "total_detections": 10,
+  "detections": [
+    {
+      "bbox": [
+        1,
+        206,
+        520,
+        772
+      ],
+      "confidence": 0.9391547441482544,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.3682640406851551,
+      "aspect_ratio": 0.9173282980918884
+    },
+    {
+      "bbox": [
+        478,
+        244,
+        977,
+        772
+      ],
+      "confidence": 0.9237666726112366,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.32961088200829275,
+      "aspect_ratio": 0.9452211856842041
+    },
+    {
+      "bbox": [
+        883,
+        251,
+        1008,
+        772
+      ],
+      "confidence": 0.8786830902099609,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.08145331408024607,
+      "aspect_ratio": 0.2396518737077713
+    },
+    {
+      "bbox": [
+        0,
+        322,
+        94,
+        561
+      ],
+      "confidence": 0.851929247379303,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.028351630260601324,
+      "aspect_ratio": 0.3965202271938324
+    },
+    {
+      "bbox": [
+        483,
+        339,
+        530,
+        488
+      ],
+      "confidence": 0.8263645172119141,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.00861931500487313,
+      "aspect_ratio": 0.31158071756362915
+    },
+    {
+      "bbox": [
+        441,
+        332,
+        487,
+        473
+      ],
+      "confidence": 0.8202580213546753,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.008161388117779505,
+      "aspect_ratio": 0.32985764741897583
+    },
+    {
+      "bbox": [
+        698,
+        194,
+        943,
+        560
+      ],
+      "confidence": 0.791850745677948,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.11259960456290187,
+      "aspect_ratio": 0.670849621295929
+    },
+    {
+      "bbox": [
+        81,
+        318,
+        175,
+        524
+      ],
+      "confidence": 0.7792320847511292,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.02406123643301309,
+      "aspect_ratio": 0.4516920745372772
+    },
+    {
+      "bbox": [
+        542,
+        469,
+        760,
+        774
+      ],
+      "confidence": 0.7605054378509521,
+      "class_name": "handbag",
+      "class_id": 26,
+      "category": "objects",
+      "color": [
+        255,
+        255,
+        0
+      ],
+      "area_ratio": 0.08292494073685977,
+      "aspect_ratio": 0.712331235408783
+    },
+    {
+      "bbox": [
+        825,
+        298,
+        895,
+        469
+      ],
+      "confidence": 0.5424447059631348,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.014953849240330108,
+      "aspect_ratio": 0.4121848940849304
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 1032,
+      "height": 774
+    },
+    "detection_methods": [],
+    "confidence_stats": {
+      "min": 0.542,
+      "max": 0.939,
+      "mean": 0.811,
+      "count": 10
+    }
+  }
+}

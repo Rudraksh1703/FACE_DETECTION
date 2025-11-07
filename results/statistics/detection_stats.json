@@ -1,0 +1,19 @@
+{
+  "face_detection": {
+    "total_runs": 0,
+    "total_detections": 0
+  },
+  "object_detection": {
+    "total_runs": 0,
+    "total_detections": 0
+  },
+  "object": {
+    "total_runs": 31,
+    "total_detections": 163
+  },
+  "last_updated": "2025-10-12T14:56:47.273270",
+  "face": {
+    "total_runs": 11,
+    "total_detections": 66
+  }
+}

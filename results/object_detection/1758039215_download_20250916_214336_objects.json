@@ -1,0 +1,25 @@
+{
+  "total_objects": 1,
+  "class_distribution": {
+    "bird": 1
+  },
+  "category_distribution": {
+    "animals": 1
+  },
+  "confidence_stats": {},
+  "object_details": [
+    {
+      "class_name": "bird",
+      "category": "animals",
+      "bbox": [
+        0,
+        38,
+        230,
+        133
+      ],
+      "confidence": 0.7696340084075928,
+      "area_ratio": 0.43427083333333333,
+      "aspect_ratio": 2.4221158027648926
+    }
+  ]
+}

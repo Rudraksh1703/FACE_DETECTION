@@ -1,0 +1,79 @@
+{
+  "result_id": "1758011051_360_F_314363347_jiMEfkFWHqJ9J5r3IjihtTlvyf7ECYpl_20250916_135411",
+  "timestamp": "2025-09-16T13:54:11.627165",
+  "original_image": "uploads\\1758011051_360_F_314363347_jiMEfkFWHqJ9J5r3IjihtTlvyf7ECYpl.jpg",
+  "detection_type": "object",
+  "total_detections": 3,
+  "detections": [
+    {
+      "bbox": [
+        176,
+        201,
+        302,
+        317
+      ],
+      "confidence": 0.9149357080459595,
+      "class_name": "donut",
+      "class_id": 54,
+      "category": "food",
+      "color": [
+        255,
+        0,
+        255
+      ],
+      "area_ratio": 0.051658886194161716,
+      "aspect_ratio": 1.0849876403808594
+    },
+    {
+      "bbox": [
+        267,
+        199,
+        351,
+        291
+      ],
+      "confidence": 0.8111209273338318,
+      "class_name": "donut",
+      "class_id": 54,
+      "category": "food",
+      "color": [
+        255,
+        0,
+        255
+      ],
+      "area_ratio": 0.02732259908368232,
+      "aspect_ratio": 0.9154778122901917
+    },
+    {
+      "bbox": [
+        101,
+        149,
+        209,
+        229
+      ],
+      "confidence": 0.7583433985710144,
+      "class_name": "donut",
+      "class_id": 54,
+      "category": "food",
+      "color": [
+        255,
+        0,
+        255
+      ],
+      "area_ratio": 0.030610323262342733,
+      "aspect_ratio": 1.3462907075881958
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 786,
+      "height": 360
+    },
+    "detection_methods": [],
+    "confidence_stats": {
+      "min": 0.758,
+      "max": 0.915,
+      "mean": 0.828,
+      "count": 3
+    }
+  }
+}

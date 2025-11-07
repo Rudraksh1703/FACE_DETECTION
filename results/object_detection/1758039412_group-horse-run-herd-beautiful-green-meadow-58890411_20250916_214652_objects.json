@@ -1,0 +1,90 @@
+{
+  "total_objects": 6,
+  "class_distribution": {
+    "horse": 6
+  },
+  "category_distribution": {
+    "animals": 6
+  },
+  "confidence_stats": {},
+  "object_details": [
+    {
+      "class_name": "horse",
+      "category": "animals",
+      "bbox": [
+        122,
+        81,
+        340,
+        322
+      ],
+      "confidence": 0.928669273853302,
+      "area_ratio": 0.16535357451319097,
+      "aspect_ratio": 0.9054334163665771
+    },
+    {
+      "class_name": "horse",
+      "category": "animals",
+      "bbox": [
+        417,
+        76,
+        589,
+        344
+      ],
+      "confidence": 0.8961694240570068,
+      "area_ratio": 0.14475204391096105,
+      "aspect_ratio": 0.6432892084121704
+    },
+    {
+      "class_name": "horse",
+      "category": "animals",
+      "bbox": [
+        301,
+        58,
+        423,
+        327
+      ],
+      "confidence": 0.8714723587036133,
+      "area_ratio": 0.10303607883165829,
+      "aspect_ratio": 0.4561458230018616
+    },
+    {
+      "class_name": "horse",
+      "category": "animals",
+      "bbox": [
+        598,
+        121,
+        762,
+        322
+      ],
+      "confidence": 0.8472228646278381,
+      "area_ratio": 0.10319984934437815,
+      "aspect_ratio": 0.8143266439437866
+    },
+    {
+      "class_name": "horse",
+      "category": "animals",
+      "bbox": [
+        542,
+        93,
+        626,
+        300
+      ],
+      "confidence": 0.7837019562721252,
+      "area_ratio": 0.05440712473500314,
+      "aspect_ratio": 0.4023774564266205
+    },
+    {
+      "class_name": "horse",
+      "category": "animals",
+      "bbox": [
+        22,
+        85,
+        174,
+        329
+      ],
+      "confidence": 0.6507273316383362,
+      "area_ratio": 0.11654765526853016,
+      "aspect_ratio": 0.6210629343986511
+    }
+  ]
+}

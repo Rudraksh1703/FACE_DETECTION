@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Detection System</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #fecfef 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .upload-section {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            border: 2px dashed #dee2e6;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .upload-section:hover {
+            border-color: #667eea;
+            background: #f0f8ff;
+        }
+
+        .file-input-wrapper {
+            position: relative;
+            display: inline-block;
+            margin: 20px 0;
+        }
+
+        .file-input {
+            display: none;
+        }
+
+        .file-input-label {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 1.1em;
+            font-weight: 600;
+            transition: transform 0.3s ease;
+            display: inline-block;
+        }
+
+        .file-input-label:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+        }
+
+        .confidence-slider {
+            margin: 20px 0;
+        }
+
+        .slider {
+            width: 100%;
+            height: 8px;
+            border-radius: 5px;
+            background: #ddd;
+            outline: none;
+            -webkit-appearance: none;
+            appearance: none;
+        }
+
+        .slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: #667eea;
+            cursor: pointer;
+        }
+
+        .detect-btn {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+            color: #333;
+            border: none;
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-size: 1.2em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin: 20px 0;
+        }
+
+        .detect-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(255, 154, 158, 0.3);
+        }
+
+        .detect-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 10px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .results {
+            display: none;
+            margin-top: 30px;
+        }
+
+        .results-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 10px 10px 0 0;
+        }
+
+        .results-content {
+            background: white;
+            border: 2px solid #667eea;
+            border-top: none;
+            border-radius: 0 0 10px 10px;
+            padding: 20px;
+        }
+
+        .image-comparison {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 20px 0;
+            align-items: start;
+        }
+
+        .image-container {
+            text-align: center;
+        }
+
+        .image-container img {
+            max-width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .stat-card {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            border-left: 4px solid #667eea;
+        }
+
+        .stat-number {
+            font-size: 2em;
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        .categories {
+            margin-top: 20px;
+        }
+
+        .category-section {
+            margin: 15px 0;
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 15px;
+        }
+
+        .category-header {
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+
+        .category-people { background-color: #e3f2fd; }
+        .category-animals { background-color: #e8f5e8; }
+        .category-vehicles { background-color: #ffebee; }
+        .category-food { background-color: #fff3e0; }
+        .category-furniture { background-color: #f3e5f5; }
+        .category-electronics { background-color: #e0f2f1; }
+        .category-objects { background-color: #fafafa; }
+
+        .object-item {
+            background: white;
+            padding: 10px;
+            margin: 5px 0;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+            font-size: 0.9em;
+        }
+
+        .error {
+            background: #ffe6e6;
+            color: #d63031;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 4px solid #d63031;
+        }
+
+        .supported-classes {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .class-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .class-item {
+            background: white;
+            padding: 8px;
+            border-radius: 5px;
+            text-align: center;
+            font-size: 0.85em;
+            border: 1px solid #e0e0e0;
+        }
+
+        @media (max-width: 768px) {
+            .image-comparison {
+                grid-template-columns: 1fr;
+            }
+            
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎯 Object Detection System</h1>
+            <p>Advanced YOLO-based detection for 80 COCO object classes</p>
+        </div>
+
+        <div class="content">
+            <div class="upload-section">
+                <h3>📸 Upload Image for Object Detection</h3>
+                <p>Supported formats: PNG, JPG, JPEG, GIF, BMP, WEBP (Max: 16MB)</p>
+                
+                <div class="file-input-wrapper">
+                    <input type="file" id="imageFile" class="file-input" accept="image/*">
+                    <label for="imageFile" class="file-input-label">Choose Image</label>
+                </div>
+
+
+                <button id="detectBtn" class="detect-btn" disabled>🔍 Detect Objects</button>
+            </div>
+
+            <div class="supported-classes">
+                <h4>🏷️ Supported Object Classes (80 total):</h4>
+                <div class="class-grid">
+                    <div class="class-item">person</div>
+                    <div class="class-item">bicycle</div>
+                    <div class="class-item">car</div>
+                    <div class="class-item">motorcycle</div>
+                    <div class="class-item">airplane</div>
+                    <div class="class-item">bus</div>
+                    <div class="class-item">train</div>
+                    <div class="class-item">truck</div>
+                    <div class="class-item">boat</div>
+                    <div class="class-item">cat</div>
+                    <div class="class-item">dog</div>
+                    <div class="class-item">horse</div>
+                    <div class="class-item">bird</div>
+                    <div class="class-item">bottle</div>
+                    <div class="class-item">cup</div>
+                    <div class="class-item">chair</div>
+                    <div class="class-item">couch</div>
+                    <div class="class-item">tv</div>
+                    <div class="class-item">laptop</div>
+                    <div class="class-item">...and 61 more</div>
+                </div>
+            </div>
+
+            <div class="loading" id="loading">
+                <div class="spinner"></div>
+                <p>Processing image... Please wait</p>
+            </div>
+
+            <div class="results" id="results">
+                <div class="results-header">
+                    <h3>🎉 Detection Results</h3>
+                </div>
+                <div class="results-content">
+                    <div class="stats" id="stats"></div>
+                    <div class="image-comparison" id="imageComparison"></div>
+                    <div class="categories" id="categories"></div>
+                </div>
+            </div>
+
+            <div id="error" class="error" style="display: none;"></div>
+        </div>
+    </div>
+
+    <script>
+        const imageFile = document.getElementById('imageFile');
+        const detectBtn = document.getElementById('detectBtn');
+        const loading = document.getElementById('loading');
+        const results = document.getElementById('results');
+        const error = document.getElementById('error');
+
+        // Enable detect button and auto-start detection when file is selected
+        imageFile.addEventListener('change', function() {
+            if (this.files.length > 0) {
+                detectBtn.disabled = false;
+                // Auto-start detection
+                setTimeout(() => {
+                    detectBtn.click();
+                }, 100);
+            } else {
+                detectBtn.disabled = true;
+            }
+        });
+
+        // Handle object detection
+        detectBtn.addEventListener('click', async function() {
+            const file = imageFile.files[0];
+            if (!file) return;
+
+            // Show loading, hide results and errors
+            loading.style.display = 'block';
+            results.style.display = 'none';
+            error.style.display = 'none';
+            detectBtn.disabled = true;
+
+            // Prepare form data
+            const formData = new FormData();
+            formData.append('file', file);
+            formData.append('confidence', 0.4);
+
+            try {
+                const response = await fetch('/detect', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                const data = await response.json();
+
+                if (data.success) {
+                    displayResults(data);
+                } else {
+                    showError(data.error || 'Detection failed');
+                }
+            } catch (err) {
+                showError('Network error: ' + err.message);
+            } finally {
+                loading.style.display = 'none';
+                detectBtn.disabled = false;
+            }
+        });
+
+        function displayResults(data) {
+            // Update stats
+            const stats = document.getElementById('stats');
+            const uniqueClasses = [...new Set(data.objects.map(obj => obj.class_name))];
+            stats.innerHTML = `
+                <div class="stat-card">
+                    <div class="stat-number">${data.objects_detected}</div>
+                    <div>Objects Found</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">${uniqueClasses.length}</div>
+                    <div>Unique Classes</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">${data.processing_time}s</div>
+                    <div>Processing Time</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">${data.objects.length > 0 ? Math.round(data.objects.reduce((sum, obj) => sum + obj.confidence, 0) / data.objects.length * 100) : 0}%</div>
+                    <div>Avg Confidence</div>
+                </div>
+            `;
+
+            // Update image comparison
+            const imageComparison = document.getElementById('imageComparison');
+            let resultImageHtml = '';
+            if (data.result_image) {
+                resultImageHtml = `<img src="${data.result_image}" alt="Result" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                   <div style="display:none; padding:20px; background:#f0f0f0; border-radius:10px; text-align:center;">
+                                       <p>Annotated image not available</p>
+                                       <small>Detection completed but result image could not be loaded</small>
+                                   </div>`;
+            } else {
+                resultImageHtml = `<div style="padding:20px; background:#f0f0f0; border-radius:10px; text-align:center;">
+                                       <p>No result image generated</p>
+                                       <small>Detection completed successfully</small>
+                                   </div>`;
+            }
+            
+            imageComparison.innerHTML = `
+                <div class="image-container">
+                    <h4>Original Image</h4>
+                    <img src="${data.original_image}" alt="Original">
+                </div>
+                <div class="image-container">
+                    <h4>Detected Objects</h4>
+                    ${resultImageHtml}
+                </div>
+            `;
+
+            // Update categories
+            const categories = document.getElementById('categories');
+            if (Object.keys(data.categories).length > 0) {
+                categories.innerHTML = `
+                    <h4>📋 Detected Objects by Category:</h4>
+                    ${Object.entries(data.categories).map(([category, objects]) => `
+                        <div class="category-section">
+                            <div class="category-header category-${category}">
+                                ${category.toUpperCase()} (${objects.length})
+                            </div>
+                            ${objects.map((obj, index) => `
+                                <div class="object-item">
+                                    <strong>${obj.class_name}</strong> - 
+                                    Confidence: ${(obj.confidence * 100).toFixed(1)}% | 
+                                    Size: ${obj.bbox[2] - obj.bbox[0]}×${obj.bbox[3] - obj.bbox[1]}px
+                                </div>
+                            `).join('')}
+                        </div>
+                    `).join('')}
+                `;
+            } else {
+                categories.innerHTML = '<p>No objects detected in the image.</p>';
+            }
+
+            results.style.display = 'block';
+        }
+
+        function showError(message) {
+            error.textContent = message;
+            error.style.display = 'block';
+        }
+    </script>
+</body>
+</html>

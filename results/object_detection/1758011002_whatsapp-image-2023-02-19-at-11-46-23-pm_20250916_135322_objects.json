@@ -1,0 +1,66 @@
+{
+  "total_objects": 4,
+  "class_distribution": {
+    "chair": 3,
+    "potted plant": 1
+  },
+  "category_distribution": {
+    "furniture": 3,
+    "objects": 1
+  },
+  "confidence_stats": {},
+  "object_details": [
+    {
+      "class_name": "chair",
+      "category": "furniture",
+      "bbox": [
+        3,
+        325,
+        196,
+        537
+      ],
+      "confidence": 0.9484784603118896,
+      "area_ratio": 0.08366290656887755,
+      "aspect_ratio": 0.9087132811546326
+    },
+    {
+      "class_name": "chair",
+      "category": "furniture",
+      "bbox": [
+        69,
+        278,
+        220,
+        451
+      ],
+      "confidence": 0.8937875032424927,
+      "area_ratio": 0.05343558274872449,
+      "aspect_ratio": 0.8698894381523132
+    },
+    {
+      "class_name": "potted plant",
+      "category": "objects",
+      "bbox": [
+        594,
+        208,
+        676,
+        345
+      ],
+      "confidence": 0.8407319188117981,
+      "area_ratio": 0.02275682995854592,
+      "aspect_ratio": 0.596535325050354
+    },
+    {
+      "class_name": "chair",
+      "category": "furniture",
+      "bbox": [
+        530,
+        334,
+        696,
+        517
+      ],
+      "confidence": 0.7888115048408508,
+      "area_ratio": 0.06220735012755102,
+      "aspect_ratio": 0.9105767011642456
+    }
+  ]
+}

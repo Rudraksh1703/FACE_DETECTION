@@ -1,0 +1,98 @@
+{
+  "result_id": "1758039035_images_4_20250916_214036",
+  "timestamp": "2025-09-16T21:40:36.427179",
+  "original_image": "uploads\\1758039035_images_4.jpg",
+  "detection_type": "object",
+  "total_detections": 4,
+  "detections": [
+    {
+      "bbox": [
+        203,
+        88,
+        256,
+        141
+      ],
+      "confidence": 0.570102334022522,
+      "class_name": "bowl",
+      "class_id": 45,
+      "category": "objects",
+      "color": [
+        255,
+        255,
+        0
+      ],
+      "area_ratio": 0.055779726698335814,
+      "aspect_ratio": 0.9851817488670349
+    },
+    {
+      "bbox": [
+        151,
+        35,
+        218,
+        102
+      ],
+      "confidence": 0.5163660049438477,
+      "class_name": "pizza",
+      "class_id": 53,
+      "category": "food",
+      "color": [
+        255,
+        0,
+        255
+      ],
+      "area_ratio": 0.08976071550546448,
+      "aspect_ratio": 1.0035456418991089
+    },
+    {
+      "bbox": [
+        231,
+        155,
+        274,
+        182
+      ],
+      "confidence": 0.49395042657852173,
+      "class_name": "pizza",
+      "class_id": 53,
+      "category": "food",
+      "color": [
+        255,
+        0,
+        255
+      ],
+      "area_ratio": 0.02319141886332588,
+      "aspect_ratio": 1.6410799026489258
+    },
+    {
+      "bbox": [
+        156,
+        106,
+        207,
+        153
+      ],
+      "confidence": 0.45317429304122925,
+      "class_name": "bowl",
+      "class_id": 45,
+      "category": "objects",
+      "color": [
+        255,
+        255,
+        0
+      ],
+      "area_ratio": 0.04750654922690015,
+      "aspect_ratio": 1.049774408340454
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 275,
+      "height": 183
+    },
+    "detection_methods": [],
+    "confidence_stats": {
+      "min": 0.453,
+      "max": 0.57,
+      "mean": 0.508,
+      "count": 4
+    }
+  }
+}

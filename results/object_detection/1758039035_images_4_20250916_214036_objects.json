@@ -1,0 +1,66 @@
+{
+  "total_objects": 4,
+  "class_distribution": {
+    "bowl": 2,
+    "pizza": 2
+  },
+  "category_distribution": {
+    "objects": 2,
+    "food": 2
+  },
+  "confidence_stats": {},
+  "object_details": [
+    {
+      "class_name": "bowl",
+      "category": "objects",
+      "bbox": [
+        203,
+        88,
+        256,
+        141
+      ],
+      "confidence": 0.570102334022522,
+      "area_ratio": 0.055779726698335814,
+      "aspect_ratio": 0.9851817488670349
+    },
+    {
+      "class_name": "pizza",
+      "category": "food",
+      "bbox": [
+        151,
+        35,
+        218,
+        102
+      ],
+      "confidence": 0.5163660049438477,
+      "area_ratio": 0.08976071550546448,
+      "aspect_ratio": 1.0035456418991089
+    },
+    {
+      "class_name": "pizza",
+      "category": "food",
+      "bbox": [
+        231,
+        155,
+        274,
+        182
+      ],
+      "confidence": 0.49395042657852173,
+      "area_ratio": 0.02319141886332588,
+      "aspect_ratio": 1.6410799026489258
+    },
+    {
+      "class_name": "bowl",
+      "category": "objects",
+      "bbox": [
+        156,
+        106,
+        207,
+        153
+      ],
+      "confidence": 0.45317429304122925,
+      "area_ratio": 0.04750654922690015,
+      "aspect_ratio": 1.049774408340454
+    }
+  ]
+}

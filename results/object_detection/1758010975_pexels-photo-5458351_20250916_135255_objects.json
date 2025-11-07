@@ -1,0 +1,196 @@
+{
+  "total_objects": 14,
+  "class_distribution": {
+    "person": 1,
+    "bird": 13
+  },
+  "category_distribution": {
+    "people": 1,
+    "animals": 13
+  },
+  "confidence_stats": {},
+  "object_details": [
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        307,
+        199,
+        448,
+        553
+      ],
+      "confidence": 0.8936514854431152,
+      "area_ratio": 0.1593840125,
+      "aspect_ratio": 0.3967500329017639
+    },
+    {
+      "class_name": "bird",
+      "category": "animals",
+      "bbox": [
+        456,
+        381,
+        499,
+        455
+      ],
+      "confidence": 0.7911559343338013,
+      "area_ratio": 0.01023117734375,
+      "aspect_ratio": 0.5822897553443909
+    },
+    {
+      "class_name": "bird",
+      "category": "animals",
+      "bbox": [
+        0,
+        414,
+        53,
+        494
+      ],
+      "confidence": 0.7760131359100342,
+      "area_ratio": 0.013645975,
+      "aspect_ratio": 0.6758222579956055
+    },
+    {
+      "class_name": "bird",
+      "category": "animals",
+      "bbox": [
+        450,
+        300,
+        499,
+        368
+      ],
+      "confidence": 0.6896572113037109,
+      "area_ratio": 0.01065216171875,
+      "aspect_ratio": 0.7402932643890381
+    },
+    {
+      "class_name": "bird",
+      "category": "animals",
+      "bbox": [
+        234,
+        414,
+        273,
+        459
+      ],
+      "confidence": 0.6142558455467224,
+      "area_ratio": 0.00564441796875,
+      "aspect_ratio": 0.8838638663291931
+    },
+    {
+      "class_name": "bird",
+      "category": "animals",
+      "bbox": [
+        0,
+        183,
+        35,
+        244
+      ],
+      "confidence": 0.565482497215271,
+      "area_ratio": 0.0067883375,
+      "aspect_ratio": 0.5755766034126282
+    },
+    {
+      "class_name": "bird",
+      "category": "animals",
+      "bbox": [
+        239,
+        336,
+        298,
+        384
+      ],
+      "confidence": 0.5327391624450684,
+      "area_ratio": 0.00907954296875,
+      "aspect_ratio": 1.244597315788269
+    },
+    {
+      "class_name": "bird",
+      "category": "animals",
+      "bbox": [
+        468,
+        126,
+        494,
+        150
+      ],
+      "confidence": 0.5153576731681824,
+      "area_ratio": 0.0019647943359375,
+      "aspect_ratio": 1.0869344472885132
+    },
+    {
+      "class_name": "bird",
+      "category": "animals",
+      "bbox": [
+        237,
+        189,
+        287,
+        244
+      ],
+      "confidence": 0.5021397471427917,
+      "area_ratio": 0.008898175,
+      "aspect_ratio": 0.9182035326957703
+    },
+    {
+      "class_name": "bird",
+      "category": "animals",
+      "bbox": [
+        100,
+        375,
+        165,
+        434
+      ],
+      "confidence": 0.4833851456642151,
+      "area_ratio": 0.0121740390625,
+      "aspect_ratio": 1.1092135906219482
+    },
+    {
+      "class_name": "bird",
+      "category": "animals",
+      "bbox": [
+        378,
+        147,
+        436,
+        186
+      ],
+      "confidence": 0.4540543258190155,
+      "area_ratio": 0.0070322765625,
+      "aspect_ratio": 1.5068687200546265
+    },
+    {
+      "class_name": "bird",
+      "category": "animals",
+      "bbox": [
+        282,
+        185,
+        319,
+        240
+      ],
+      "confidence": 0.41934511065483093,
+      "area_ratio": 0.0065054625,
+      "aspect_ratio": 0.6843929290771484
+    },
+    {
+      "class_name": "bird",
+      "category": "animals",
+      "bbox": [
+        431,
+        270,
+        479,
+        316
+      ],
+      "confidence": 0.4077025055885315,
+      "area_ratio": 0.0069867890625,
+      "aspect_ratio": 1.02192223072052
+    },
+    {
+      "class_name": "bird",
+      "category": "animals",
+      "bbox": [
+        298,
+        379,
+        331,
+        403
+      ],
+      "confidence": 0.40509870648384094,
+      "area_ratio": 0.0025126955078125,
+      "aspect_ratio": 1.380389928817749
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "total_faces": 8,
+  "detection_methods": {
+    "MTCNN": 7,
+    "MediaPipe": 1
+  },
+  "size_distribution": {
+    "small": 8,
+    "medium": 0,
+    "large": 0
+  },
+  "confidence_levels": {
+    "high": 8,
+    "medium": 0,
+    "low": 0
+  },
+  "face_details": [
+    {
+      "bbox": [
+        447,
+        97,
+        473,
+        130
+      ],
+      "confidence": 0.9999263286590576,
+      "method": "MTCNN",
+      "area": 858
+    },
+    {
+      "bbox": [
+        775,
+        79,
+        803,
+        114
+      ],
+      "confidence": 0.9997913241386414,
+      "method": "MTCNN",
+      "area": 980
+    },
+    {
+      "bbox": [
+        586,
+        103,
+        612,
+        134
+      ],
+      "confidence": 0.9994995594024658,
+      "method": "MTCNN",
+      "area": 806
+    },
+    {
+      "bbox": [
+        941,
+        96,
+        976,
+        139
+      ],
+      "confidence": 0.9994266033172607,
+      "method": "MTCNN",
+      "area": 1505
+    },
+    {
+      "bbox": [
+        159,
+        68,
+        186,
+        109
+      ],
+      "confidence": 0.996743381023407,
+      "method": "MTCNN",
+      "area": 1107
+    },
+    {
+      "bbox": [
+        867,
+        77,
+        899,
+        118
+      ],
+      "confidence": 0.9839770197868347,
+      "method": "MTCNN",
+      "area": 1312
+    },
+    {
+      "bbox": [
+        644,
+        85,
+        675,
+        125
+      ],
+      "confidence": 0.9792518019676208,
+      "method": "MTCNN",
+      "area": 1240
+    },
+    {
+      "bbox": [
+        520,
+        98,
+        549,
+        127
+      ],
+      "confidence": 0.904818058013916,
+      "method": "MediaPipe",
+      "area": 841
+    }
+  ]
+}

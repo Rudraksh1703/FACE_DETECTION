@@ -1,0 +1,41 @@
+{
+  "result_id": "1758039259_360_F_877868541_BVOeis3zfexVFiPU9cpxfMyrpkSapa3J_20250916_214419",
+  "timestamp": "2025-09-16T21:44:19.473042",
+  "original_image": "uploads\\1758039259_360_F_877868541_BVOeis3zfexVFiPU9cpxfMyrpkSapa3J.jpg",
+  "detection_type": "object",
+  "total_detections": 1,
+  "detections": [
+    {
+      "bbox": [
+        15,
+        39,
+        229,
+        271
+      ],
+      "confidence": 0.4085877537727356,
+      "class_name": "dog",
+      "class_id": 16,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.21428864332231726,
+      "aspect_ratio": 0.9209749102592468
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 643,
+      "height": 360
+    },
+    "detection_methods": [],
+    "confidence_stats": {
+      "min": 0.409,
+      "max": 0.409,
+      "mean": 0.409,
+      "count": 1
+    }
+  }
+}

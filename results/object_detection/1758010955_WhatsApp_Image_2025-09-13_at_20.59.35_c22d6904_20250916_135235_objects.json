@@ -1,0 +1,144 @@
+{
+  "total_objects": 10,
+  "class_distribution": {
+    "person": 9,
+    "handbag": 1
+  },
+  "category_distribution": {
+    "people": 9,
+    "objects": 1
+  },
+  "confidence_stats": {},
+  "object_details": [
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        1,
+        206,
+        520,
+        772
+      ],
+      "confidence": 0.9391547441482544,
+      "area_ratio": 0.3682640406851551,
+      "aspect_ratio": 0.9173282980918884
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        478,
+        244,
+        977,
+        772
+      ],
+      "confidence": 0.9237666726112366,
+      "area_ratio": 0.32961088200829275,
+      "aspect_ratio": 0.9452211856842041
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        883,
+        251,
+        1008,
+        772
+      ],
+      "confidence": 0.8786830902099609,
+      "area_ratio": 0.08145331408024607,
+      "aspect_ratio": 0.2396518737077713
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        0,
+        322,
+        94,
+        561
+      ],
+      "confidence": 0.851929247379303,
+      "area_ratio": 0.028351630260601324,
+      "aspect_ratio": 0.3965202271938324
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        483,
+        339,
+        530,
+        488
+      ],
+      "confidence": 0.8263645172119141,
+      "area_ratio": 0.00861931500487313,
+      "aspect_ratio": 0.31158071756362915
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        441,
+        332,
+        487,
+        473
+      ],
+      "confidence": 0.8202580213546753,
+      "area_ratio": 0.008161388117779505,
+      "aspect_ratio": 0.32985764741897583
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        698,
+        194,
+        943,
+        560
+      ],
+      "confidence": 0.791850745677948,
+      "area_ratio": 0.11259960456290187,
+      "aspect_ratio": 0.670849621295929
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        81,
+        318,
+        175,
+        524
+      ],
+      "confidence": 0.7792320847511292,
+      "area_ratio": 0.02406123643301309,
+      "aspect_ratio": 0.4516920745372772
+    },
+    {
+      "class_name": "handbag",
+      "category": "objects",
+      "bbox": [
+        542,
+        469,
+        760,
+        774
+      ],
+      "confidence": 0.7605054378509521,
+      "area_ratio": 0.08292494073685977,
+      "aspect_ratio": 0.712331235408783
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        825,
+        298,
+        895,
+        469
+      ],
+      "confidence": 0.5424447059631348,
+      "area_ratio": 0.014953849240330108,
+      "aspect_ratio": 0.4121848940849304
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "result_id": "1758011112_WhatsApp_Image_2025-01-16_at_18.01.38_7c6dbb90_20250916_135519",
+  "timestamp": "2025-09-16T13:55:19.716791",
+  "original_image": "uploads\\1758011112_WhatsApp_Image_2025-01-16_at_18.01.38_7c6dbb90.jpg",
+  "detection_type": "face",
+  "total_detections": 1,
+  "detections": [
+    {
+      "bbox": [
+        1508,
+        348,
+        2177,
+        1154
+      ],
+      "confidence": 0.9999971389770508,
+      "method": "MTCNN"
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 3000,
+      "height": 4000
+    },
+    "detection_methods": [
+      "MTCNN"
+    ],
+    "confidence_stats": {
+      "min": 1.0,
+      "max": 1.0,
+      "mean": 1.0,
+      "count": 1
+    }
+  }
+}

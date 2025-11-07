@@ -1,0 +1,64 @@
+{
+  "total_objects": 4,
+  "class_distribution": {
+    "bird": 4
+  },
+  "category_distribution": {
+    "animals": 4
+  },
+  "confidence_stats": {},
+  "object_details": [
+    {
+      "class_name": "bird",
+      "category": "animals",
+      "bbox": [
+        88,
+        902,
+        492,
+        1322
+      ],
+      "confidence": 0.9402485489845276,
+      "area_ratio": 0.12413742529743955,
+      "aspect_ratio": 0.961760401725769
+    },
+    {
+      "class_name": "bird",
+      "category": "animals",
+      "bbox": [
+        295,
+        83,
+        636,
+        506
+      ],
+      "confidence": 0.9374385476112366,
+      "area_ratio": 0.10528199645448398,
+      "aspect_ratio": 0.8039056062698364
+    },
+    {
+      "class_name": "bird",
+      "category": "animals",
+      "bbox": [
+        432,
+        353,
+        855,
+        653
+      ],
+      "confidence": 0.9308580756187439,
+      "area_ratio": 0.09289427874335215,
+      "aspect_ratio": 1.4122178554534912
+    },
+    {
+      "class_name": "bird",
+      "category": "animals",
+      "bbox": [
+        303,
+        655,
+        869,
+        954
+      ],
+      "confidence": 0.9098736047744751,
+      "area_ratio": 0.12373443125536854,
+      "aspect_ratio": 1.8923554420471191
+    }
+  ]
+}

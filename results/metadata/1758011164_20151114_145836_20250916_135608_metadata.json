@@ -1,0 +1,64 @@
+{
+  "result_id": "1758011164_20151114_145836_20250916_135608",
+  "timestamp": "2025-09-16T13:56:08.802480",
+  "original_image": "uploads\\1758011164_20151114_145836.jpg",
+  "detection_type": "face",
+  "total_detections": 4,
+  "detections": [
+    {
+      "bbox": [
+        594,
+        739,
+        673,
+        834
+      ],
+      "confidence": 0.9999986886978149,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        613,
+        948,
+        693,
+        1052
+      ],
+      "confidence": 0.9999977350234985,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        614,
+        581,
+        690,
+        671
+      ],
+      "confidence": 0.999933123588562,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        585,
+        1094,
+        662,
+        1186
+      ],
+      "confidence": 0.9997454285621643,
+      "method": "MTCNN"
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 1079,
+      "height": 1919
+    },
+    "detection_methods": [
+      "MTCNN"
+    ],
+    "confidence_stats": {
+      "min": 1.0,
+      "max": 1.0,
+      "mean": 1.0,
+      "count": 4
+    }
+  }
+}

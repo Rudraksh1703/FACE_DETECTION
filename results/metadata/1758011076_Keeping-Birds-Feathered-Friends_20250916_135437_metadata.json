@@ -1,0 +1,60 @@
+{
+  "result_id": "1758011076_Keeping-Birds-Feathered-Friends_20250916_135437",
+  "timestamp": "2025-09-16T13:54:37.257571",
+  "original_image": "uploads\\1758011076_Keeping-Birds-Feathered-Friends.jpg",
+  "detection_type": "object",
+  "total_detections": 2,
+  "detections": [
+    {
+      "bbox": [
+        559,
+        223,
+        2513,
+        1236
+      ],
+      "confidence": 0.8835636377334595,
+      "class_name": "bird",
+      "class_id": 14,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.4556389147208309,
+      "aspect_ratio": 1.9289348125457764
+    },
+    {
+      "bbox": [
+        232,
+        668,
+        1239,
+        1505
+      ],
+      "confidence": 0.7473685145378113,
+      "class_name": "bird",
+      "class_id": 14,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.19412082903653508,
+      "aspect_ratio": 1.2023016214370728
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 2560,
+      "height": 1697
+    },
+    "detection_methods": [],
+    "confidence_stats": {
+      "min": 0.747,
+      "max": 0.884,
+      "mean": 0.815,
+      "count": 2
+    }
+  }
+}

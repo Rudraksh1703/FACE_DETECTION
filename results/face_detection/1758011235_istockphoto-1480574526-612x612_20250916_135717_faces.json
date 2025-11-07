@@ -1,0 +1,172 @@
+{
+  "total_faces": 14,
+  "detection_methods": {
+    "MTCNN": 14
+  },
+  "size_distribution": {
+    "small": 14,
+    "medium": 0,
+    "large": 0
+  },
+  "confidence_levels": {
+    "high": 14,
+    "medium": 0,
+    "low": 0
+  },
+  "face_details": [
+    {
+      "bbox": [
+        70,
+        195,
+        109,
+        245
+      ],
+      "confidence": 0.9999992847442627,
+      "method": "MTCNN",
+      "area": 1950
+    },
+    {
+      "bbox": [
+        144,
+        178,
+        181,
+        227
+      ],
+      "confidence": 0.9999988079071045,
+      "method": "MTCNN",
+      "area": 1813
+    },
+    {
+      "bbox": [
+        91,
+        107,
+        133,
+        157
+      ],
+      "confidence": 0.9999972581863403,
+      "method": "MTCNN",
+      "area": 2100
+    },
+    {
+      "bbox": [
+        238,
+        172,
+        275,
+        224
+      ],
+      "confidence": 0.999992847442627,
+      "method": "MTCNN",
+      "area": 1924
+    },
+    {
+      "bbox": [
+        493,
+        120,
+        525,
+        158
+      ],
+      "confidence": 0.9999867677688599,
+      "method": "MTCNN",
+      "area": 1216
+    },
+    {
+      "bbox": [
+        528,
+        168,
+        561,
+        205
+      ],
+      "confidence": 0.9999797344207764,
+      "method": "MTCNN",
+      "area": 1221
+    },
+    {
+      "bbox": [
+        142,
+        79,
+        178,
+        125
+      ],
+      "confidence": 0.9999774694442749,
+      "method": "MTCNN",
+      "area": 1656
+    },
+    {
+      "bbox": [
+        460,
+        170,
+        488,
+        201
+      ],
+      "confidence": 0.999862551689148,
+      "method": "MTCNN",
+      "area": 868
+    },
+    {
+      "bbox": [
+        376,
+        176,
+        410,
+        214
+      ],
+      "confidence": 0.9998257756233215,
+      "method": "MTCNN",
+      "area": 1292
+    },
+    {
+      "bbox": [
+        324,
+        162,
+        356,
+        203
+      ],
+      "confidence": 0.9997748732566833,
+      "method": "MTCNN",
+      "area": 1312
+    },
+    {
+      "bbox": [
+        294,
+        129,
+        324,
+        165
+      ],
+      "confidence": 0.9997397065162659,
+      "method": "MTCNN",
+      "area": 1080
+    },
+    {
+      "bbox": [
+        564,
+        126,
+        597,
+        168
+      ],
+      "confidence": 0.9994605183601379,
+      "method": "MTCNN",
+      "area": 1386
+    },
+    {
+      "bbox": [
+        446,
+        126,
+        475,
+        161
+      ],
+      "confidence": 0.9992232322692871,
+      "method": "MTCNN",
+      "area": 1015
+    },
+    {
+      "bbox": [
+        243,
+        100,
+        277,
+        143
+      ],
+      "confidence": 0.9834418892860413,
+      "method": "MTCNN",
+      "area": 1462
+    }
+  ]
+}

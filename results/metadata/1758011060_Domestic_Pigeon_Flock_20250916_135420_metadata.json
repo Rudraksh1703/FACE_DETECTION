@@ -1,0 +1,98 @@
+{
+  "result_id": "1758011060_Domestic_Pigeon_Flock_20250916_135420",
+  "timestamp": "2025-09-16T13:54:20.662579",
+  "original_image": "uploads\\1758011060_Domestic_Pigeon_Flock.jpg",
+  "detection_type": "object",
+  "total_detections": 4,
+  "detections": [
+    {
+      "bbox": [
+        88,
+        902,
+        492,
+        1322
+      ],
+      "confidence": 0.9402485489845276,
+      "class_name": "bird",
+      "class_id": 14,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.12413742529743955,
+      "aspect_ratio": 0.961760401725769
+    },
+    {
+      "bbox": [
+        295,
+        83,
+        636,
+        506
+      ],
+      "confidence": 0.9374385476112366,
+      "class_name": "bird",
+      "class_id": 14,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.10528199645448398,
+      "aspect_ratio": 0.8039056062698364
+    },
+    {
+      "bbox": [
+        432,
+        353,
+        855,
+        653
+      ],
+      "confidence": 0.9308580756187439,
+      "class_name": "bird",
+      "class_id": 14,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.09289427874335215,
+      "aspect_ratio": 1.4122178554534912
+    },
+    {
+      "bbox": [
+        303,
+        655,
+        869,
+        954
+      ],
+      "confidence": 0.9098736047744751,
+      "class_name": "bird",
+      "class_id": 14,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.12373443125536854,
+      "aspect_ratio": 1.8923554420471191
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 975,
+      "height": 1403
+    },
+    "detection_methods": [],
+    "confidence_stats": {
+      "min": 0.91,
+      "max": 0.94,
+      "mean": 0.93,
+      "count": 4
+    }
+  }
+}

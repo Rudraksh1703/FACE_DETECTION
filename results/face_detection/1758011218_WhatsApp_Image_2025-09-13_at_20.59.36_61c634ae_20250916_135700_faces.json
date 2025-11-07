@@ -1,0 +1,151 @@
+{
+  "total_faces": 12,
+  "detection_methods": {
+    "MTCNN": 10,
+    "OpenCV": 2
+  },
+  "size_distribution": {
+    "small": 2,
+    "medium": 10,
+    "large": 0
+  },
+  "confidence_levels": {
+    "high": 10,
+    "medium": 2,
+    "low": 0
+  },
+  "face_details": [
+    {
+      "bbox": [
+        435,
+        282,
+        479,
+        332
+      ],
+      "confidence": 0.9999995231628418,
+      "method": "MTCNN",
+      "area": 2200
+    },
+    {
+      "bbox": [
+        244,
+        402,
+        304,
+        470
+      ],
+      "confidence": 0.9999994039535522,
+      "method": "MTCNN",
+      "area": 4080
+    },
+    {
+      "bbox": [
+        934,
+        151,
+        984,
+        209
+      ],
+      "confidence": 0.9999992847442627,
+      "method": "MTCNN",
+      "area": 2900
+    },
+    {
+      "bbox": [
+        518,
+        409,
+        569,
+        466
+      ],
+      "confidence": 0.9999953508377075,
+      "method": "MTCNN",
+      "area": 2907
+    },
+    {
+      "bbox": [
+        403,
+        388,
+        454,
+        449
+      ],
+      "confidence": 0.999995231628418,
+      "method": "MTCNN",
+      "area": 3111
+    },
+    {
+      "bbox": [
+        844,
+        313,
+        890,
+        368
+      ],
+      "confidence": 0.9999902248382568,
+      "method": "MTCNN",
+      "area": 2530
+    },
+    {
+      "bbox": [
+        1015,
+        405,
+        1067,
+        466
+      ],
+      "confidence": 0.9999682903289795,
+      "method": "MTCNN",
+      "area": 3172
+    },
+    {
+      "bbox": [
+        281,
+        131,
+        324,
+        185
+      ],
+      "confidence": 0.9999603033065796,
+      "method": "MTCNN",
+      "area": 2322
+    },
+    {
+      "bbox": [
+        824,
+        401,
+        880,
+        465
+      ],
+      "confidence": 0.9999257326126099,
+      "method": "MTCNN",
+      "area": 3584
+    },
+    {
+      "bbox": [
+        860,
+        589,
+        914,
+        655
+      ],
+      "confidence": 0.9164401292800903,
+      "method": "MTCNN",
+      "area": 3564
+    },
+    {
+      "bbox": [
+        328,
+        500,
+        388,
+        560
+      ],
+      "confidence": 0.85,
+      "method": "OpenCV",
+      "area": 3600
+    },
+    {
+      "bbox": [
+        334,
+        425,
+        420,
+        511
+      ],
+      "confidence": 0.85,
+      "method": "OpenCV",
+      "area": 7396
+    }
+  ]
+}

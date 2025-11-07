@@ -1,0 +1,25 @@
+{
+  "total_objects": 1,
+  "class_distribution": {
+    "person": 1
+  },
+  "category_distribution": {
+    "people": 1
+  },
+  "confidence_stats": {},
+  "object_details": [
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        1,
+        408,
+        570,
+        1277
+      ],
+      "confidence": 0.685421884059906,
+      "area_ratio": 0.40258890787760415,
+      "aspect_ratio": 0.6545408964157104
+    }
+  ]
+}

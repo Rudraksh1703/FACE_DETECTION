@@ -1,0 +1,193 @@
+{
+  "result_id": "1758039082_WhatsApp_Image_2025-09-13_at_20.59.36_61c634ae_20250916_214122",
+  "timestamp": "2025-09-16T21:41:22.631079",
+  "original_image": "uploads\\1758039082_WhatsApp_Image_2025-09-13_at_20.59.36_61c634ae.jpg",
+  "detection_type": "object",
+  "total_detections": 9,
+  "detections": [
+    {
+      "bbox": [
+        459,
+        379,
+        745,
+        848
+      ],
+      "confidence": 0.9113172888755798,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.12268052095545134,
+      "aspect_ratio": 0.6093360185623169
+    },
+    {
+      "bbox": [
+        729,
+        373,
+        1006,
+        849
+      ],
+      "confidence": 0.9066049456596375,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.12085254306949736,
+      "aspect_ratio": 0.5827928185462952
+    },
+    {
+      "bbox": [
+        962,
+        376,
+        1165,
+        848
+      ],
+      "confidence": 0.904786229133606,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.0875022181592541,
+      "aspect_ratio": 0.42964380979537964
+    },
+    {
+      "bbox": [
+        160,
+        379,
+        340,
+        849
+      ],
+      "confidence": 0.8848053812980652,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.07763953795885845,
+      "aspect_ratio": 0.38383781909942627
+    },
+    {
+      "bbox": [
+        916,
+        133,
+        1081,
+        483
+      ],
+      "confidence": 0.8776272535324097,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.05274982698357818,
+      "aspect_ratio": 0.47149181365966797
+    },
+    {
+      "bbox": [
+        317,
+        365,
+        514,
+        849
+      ],
+      "confidence": 0.8762257099151611,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.0871598488560595,
+      "aspect_ratio": 0.40725138783454895
+    },
+    {
+      "bbox": [
+        197,
+        117,
+        404,
+        474
+      ],
+      "confidence": 0.8733913898468018,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.06772414427709188,
+      "aspect_ratio": 0.5799564123153687
+    },
+    {
+      "bbox": [
+        352,
+        257,
+        515,
+        474
+      ],
+      "confidence": 0.844092845916748,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.032499789632638484,
+      "aspect_ratio": 0.7568240761756897
+    },
+    {
+      "bbox": [
+        785,
+        297,
+        959,
+        480
+      ],
+      "confidence": 0.8024730086326599,
+      "class_name": "person",
+      "class_id": 0,
+      "category": "people",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "area_ratio": 0.029103269051555174,
+      "aspect_ratio": 0.9534704685211182
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 1280,
+      "height": 853
+    },
+    "detection_methods": [],
+    "confidence_stats": {
+      "min": 0.802,
+      "max": 0.911,
+      "mean": 0.876,
+      "count": 9
+    }
+  }
+}

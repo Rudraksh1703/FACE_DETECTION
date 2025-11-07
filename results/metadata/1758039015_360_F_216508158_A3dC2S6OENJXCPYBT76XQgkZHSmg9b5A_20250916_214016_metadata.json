@@ -1,0 +1,60 @@
+{
+  "result_id": "1758039015_360_F_216508158_A3dC2S6OENJXCPYBT76XQgkZHSmg9b5A_20250916_214016",
+  "timestamp": "2025-09-16T21:40:16.305919",
+  "original_image": "uploads\\1758039015_360_F_216508158_A3dC2S6OENJXCPYBT76XQgkZHSmg9b5A.jpg",
+  "detection_type": "object",
+  "total_detections": 2,
+  "detections": [
+    {
+      "bbox": [
+        64,
+        79,
+        190,
+        330
+      ],
+      "confidence": 0.9297636151313782,
+      "class_name": "cat",
+      "class_id": 15,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.1874039598108747,
+      "aspect_ratio": 0.499872088432312
+    },
+    {
+      "bbox": [
+        172,
+        34,
+        452,
+        319
+      ],
+      "confidence": 0.8712373971939087,
+      "class_name": "dog",
+      "class_id": 16,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.46963670951536646,
+      "aspect_ratio": 0.9817417860031128
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 470,
+      "height": 360
+    },
+    "detection_methods": [],
+    "confidence_stats": {
+      "min": 0.871,
+      "max": 0.93,
+      "mean": 0.901,
+      "count": 2
+    }
+  }
+}

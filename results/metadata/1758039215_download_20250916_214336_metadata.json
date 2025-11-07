@@ -1,0 +1,41 @@
+{
+  "result_id": "1758039215_download_20250916_214336",
+  "timestamp": "2025-09-16T21:43:36.237403",
+  "original_image": "uploads\\1758039215_download.jpeg",
+  "detection_type": "object",
+  "total_detections": 1,
+  "detections": [
+    {
+      "bbox": [
+        0,
+        38,
+        230,
+        133
+      ],
+      "confidence": 0.7696340084075928,
+      "class_name": "bird",
+      "class_id": 14,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.43427083333333333,
+      "aspect_ratio": 2.4221158027648926
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 275,
+      "height": 183
+    },
+    "detection_methods": [],
+    "confidence_stats": {
+      "min": 0.77,
+      "max": 0.77,
+      "mean": 0.77,
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "result_id": "1758039430_pngtree-group-of-horses-in-a-field-together-image_2941723_20250916_214710",
+  "timestamp": "2025-09-16T21:47:10.435855",
+  "original_image": "uploads\\1758039430_pngtree-group-of-horses-in-a-field-together-image_2941723.jpg",
+  "detection_type": "object",
+  "total_detections": 4,
+  "detections": [
+    {
+      "bbox": [
+        430,
+        57,
+        639,
+        356
+      ],
+      "confidence": 0.9383729100227356,
+      "class_name": "horse",
+      "class_id": 17,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.27112452259966924,
+      "aspect_ratio": 0.6985033750534058
+    },
+    {
+      "bbox": [
+        2,
+        54,
+        334,
+        356
+      ],
+      "confidence": 0.877733588218689,
+      "class_name": "horse",
+      "class_id": 17,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.4362403975887883,
+      "aspect_ratio": 1.097446322441101
+    },
+    {
+      "bbox": [
+        219,
+        37,
+        350,
+        356
+      ],
+      "confidence": 0.8226454854011536,
+      "class_name": "horse",
+      "class_id": 17,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.1813945632127002,
+      "aspect_ratio": 0.4098856449127197
+    },
+    {
+      "bbox": [
+        336,
+        62,
+        499,
+        355
+      ],
+      "confidence": 0.763053297996521,
+      "class_name": "horse",
+      "class_id": 17,
+      "category": "animals",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "area_ratio": 0.20759727881811454,
+      "aspect_ratio": 0.5566161274909973
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 640,
+      "height": 359
+    },
+    "detection_methods": [],
+    "confidence_stats": {
+      "min": 0.763,
+      "max": 0.938,
+      "mean": 0.85,
+      "count": 4
+    }
+  }
+}

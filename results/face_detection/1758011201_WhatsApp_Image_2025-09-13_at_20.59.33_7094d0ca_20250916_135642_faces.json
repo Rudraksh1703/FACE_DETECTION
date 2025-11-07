@@ -1,0 +1,40 @@
+{
+  "total_faces": 2,
+  "detection_methods": {
+    "MTCNN": 2
+  },
+  "size_distribution": {
+    "small": 0,
+    "medium": 0,
+    "large": 2
+  },
+  "confidence_levels": {
+    "high": 2,
+    "medium": 0,
+    "low": 0
+  },
+  "face_details": [
+    {
+      "bbox": [
+        508,
+        89,
+        623,
+        255
+      ],
+      "confidence": 0.9999901056289673,
+      "method": "MTCNN",
+      "area": 19090
+    },
+    {
+      "bbox": [
+        394,
+        73,
+        518,
+        234
+      ],
+      "confidence": 0.9999191761016846,
+      "method": "MTCNN",
+      "area": 19964
+    }
+  ]
+}

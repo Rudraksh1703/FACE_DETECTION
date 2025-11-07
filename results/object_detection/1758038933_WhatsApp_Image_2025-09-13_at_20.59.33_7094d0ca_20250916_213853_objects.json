@@ -1,0 +1,38 @@
+{
+  "total_objects": 2,
+  "class_distribution": {
+    "person": 2
+  },
+  "category_distribution": {
+    "people": 2
+  },
+  "confidence_stats": {},
+  "object_details": [
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        92,
+        0,
+        538,
+        380
+      ],
+      "confidence": 0.8778162598609924,
+      "area_ratio": 0.6392607422317558,
+      "aspect_ratio": 1.1725925207138062
+    },
+    {
+      "class_name": "person",
+      "category": "people",
+      "bbox": [
+        485,
+        32,
+        685,
+        380
+      ],
+      "confidence": 0.5672211647033691,
+      "area_ratio": 0.26353350196944064,
+      "aspect_ratio": 0.5737394690513611
+    }
+  ]
+}

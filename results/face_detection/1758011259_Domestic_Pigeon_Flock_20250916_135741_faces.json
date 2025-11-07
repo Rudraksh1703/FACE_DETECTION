@@ -1,0 +1,15 @@
+{
+  "total_faces": 0,
+  "detection_methods": {},
+  "size_distribution": {
+    "small": 0,
+    "medium": 0,
+    "large": 0
+  },
+  "confidence_levels": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "face_details": []
+}

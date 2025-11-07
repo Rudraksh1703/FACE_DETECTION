@@ -1,0 +1,145 @@
+{
+  "result_id": "1758011218_WhatsApp_Image_2025-09-13_at_20.59.36_61c634ae_20250916_135700",
+  "timestamp": "2025-09-16T13:57:00.792519",
+  "original_image": "uploads\\1758011218_WhatsApp_Image_2025-09-13_at_20.59.36_61c634ae.jpg",
+  "detection_type": "face",
+  "total_detections": 12,
+  "detections": [
+    {
+      "bbox": [
+        435,
+        282,
+        479,
+        332
+      ],
+      "confidence": 0.9999995231628418,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        244,
+        402,
+        304,
+        470
+      ],
+      "confidence": 0.9999994039535522,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        934,
+        151,
+        984,
+        209
+      ],
+      "confidence": 0.9999992847442627,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        518,
+        409,
+        569,
+        466
+      ],
+      "confidence": 0.9999953508377075,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        403,
+        388,
+        454,
+        449
+      ],
+      "confidence": 0.999995231628418,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        844,
+        313,
+        890,
+        368
+      ],
+      "confidence": 0.9999902248382568,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        1015,
+        405,
+        1067,
+        466
+      ],
+      "confidence": 0.9999682903289795,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        281,
+        131,
+        324,
+        185
+      ],
+      "confidence": 0.9999603033065796,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        824,
+        401,
+        880,
+        465
+      ],
+      "confidence": 0.9999257326126099,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        860,
+        589,
+        914,
+        655
+      ],
+      "confidence": 0.9164401292800903,
+      "method": "MTCNN"
+    },
+    {
+      "bbox": [
+        328,
+        500,
+        388,
+        560
+      ],
+      "confidence": 0.85,
+      "method": "OpenCV"
+    },
+    {
+      "bbox": [
+        334,
+        425,
+        420,
+        511
+      ],
+      "confidence": 0.85,
+      "method": "OpenCV"
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 1280,
+      "height": 853
+    },
+    "detection_methods": [
+      "OpenCV",
+      "MTCNN"
+    ],
+    "confidence_stats": {
+      "min": 0.85,
+      "max": 1.0,
+      "mean": 0.968,
+      "count": 12
+    }
+  }
+}

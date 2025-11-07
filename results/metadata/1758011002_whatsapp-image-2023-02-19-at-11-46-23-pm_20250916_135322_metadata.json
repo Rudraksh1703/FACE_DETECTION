@@ -1,0 +1,98 @@
+{
+  "result_id": "1758011002_whatsapp-image-2023-02-19-at-11-46-23-pm_20250916_135322",
+  "timestamp": "2025-09-16T13:53:22.644470",
+  "original_image": "uploads\\1758011002_whatsapp-image-2023-02-19-at-11-46-23-pm.webp",
+  "detection_type": "object",
+  "total_detections": 4,
+  "detections": [
+    {
+      "bbox": [
+        3,
+        325,
+        196,
+        537
+      ],
+      "confidence": 0.9484784603118896,
+      "class_name": "chair",
+      "class_id": 56,
+      "category": "furniture",
+      "color": [
+        0,
+        255,
+        255
+      ],
+      "area_ratio": 0.08366290656887755,
+      "aspect_ratio": 0.9087132811546326
+    },
+    {
+      "bbox": [
+        69,
+        278,
+        220,
+        451
+      ],
+      "confidence": 0.8937875032424927,
+      "class_name": "chair",
+      "class_id": 56,
+      "category": "furniture",
+      "color": [
+        0,
+        255,
+        255
+      ],
+      "area_ratio": 0.05343558274872449,
+      "aspect_ratio": 0.8698894381523132
+    },
+    {
+      "bbox": [
+        594,
+        208,
+        676,
+        345
+      ],
+      "confidence": 0.8407319188117981,
+      "class_name": "potted plant",
+      "class_id": 58,
+      "category": "objects",
+      "color": [
+        255,
+        255,
+        0
+      ],
+      "area_ratio": 0.02275682995854592,
+      "aspect_ratio": 0.596535325050354
+    },
+    {
+      "bbox": [
+        530,
+        334,
+        696,
+        517
+      ],
+      "confidence": 0.7888115048408508,
+      "class_name": "chair",
+      "class_id": 56,
+      "category": "furniture",
+      "color": [
+        0,
+        255,
+        255
+      ],
+      "area_ratio": 0.06220735012755102,
+      "aspect_ratio": 0.9105767011642456
+    }
+  ],
+  "processing_info": {
+    "image_size": {
+      "width": 700,
+      "height": 700
+    },
+    "detection_methods": [],
+    "confidence_stats": {
+      "min": 0.789,
+      "max": 0.948,
+      "mean": 0.868,
+      "count": 4
+    }
+  }
+}
